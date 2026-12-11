@@ -1,0 +1,30 @@
+{
+  "name": "VetaPet",
+  "short_name": "VetaPet",
+  "lang": "es",
+  "description": "La salud de tus mascotas: vacunas, alergias, medicación, cuidados y urgencias.",
+  "start_url": "/vetapet/",
+  "scope": "/vetapet/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8FAFC",
+  "theme_color": "#166534",
+  "icons": [
+    {
+      "src": "/vetapet/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/vetapet/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/vetapet/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
