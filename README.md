@@ -1,56 +1,60 @@
-<p align="center"><img src="docs/icon.png" width="96" alt="VetaPet"></p>
+<p align="center"><img src="docs/icon.png" width="96" alt="Zoocarta"></p>
 
-<h1 align="center">VetaPet</h1>
+<h1 align="center">Zoocarta</h1>
 
-<p align="center"><b>La salud de tu mascota, siempre a mano. · Your pet's health, always at hand.</b></p>
+<p align="center"><b>Su salud, firmada. · Their health, signed.</b></p>
 
 ---
 
-## 🇪🇸 Español
+## Español
 
-**VetaPet** reúne en tu móvil todo lo importante de la salud de tus mascotas: vacunas, alergias, medicación, cuidados rutinarios y una ficha de urgencia lista para enseñar o llamar en dos toques.
+**Zoocarta** es la carta de salud de cada animal: la lleva el dueño, la firma el veterinario y se entiende en cualquier idioma.
 
-- 🐶 Perros, gatos, conejos, hurones, aves, reptiles y hasta 13 especies.
-- 💉 Cartilla de vacunas con recordatorios de la próxima dosis.
-- 🚑 Ficha de urgencia con alergias, enfermedades y medicación, y llamada directa a tu clínica 24 h.
-- 📍 Veterinarios, urgencias 24 h, pipicanes y playas para perros cerca de ti.
-- 🩺 Modo profesional para veterinarios y ATV: el dueño comparte la ficha con un PIN temporal.
-- 🔒 Tus datos se guardan en tu móvil y funcionan sin cobertura.
-- 🌍 Español, English, Français, Deutsch y Русский.
+- Vacunas, alergias, medicación y cuidados de tu animal, con aviso antes de cada fecha.
+- Ficha de urgencia con alergias y medicación, y llamada a tu clínica 24 h en 2 toques.
+- Seguro de cada animal, con aviso 30 días antes del vencimiento.
+- Veterinarios, urgencias 24 h, pipicanes y playas para perros cerca de ti.
+- **Zoocarta Pro** para veterinarios y auxiliares (ATV): el dueño comparte la ficha con un PIN temporal y el veterinario firma con su número de colegiado.
+- Tus datos se guardan cifrados en tu móvil, con bloqueo por huella o PIN. Funciona sin cobertura.
+- Español, English, Français, Deutsch y Русский.
 
-> Versión de prueba (beta). Las certificaciones de vacunas todavía no están verificadas y no sustituyen al pasaporte europeo.
+> Versión de prueba. Las firmas aún no se verifican con el colegio y no sustituyen al pasaporte europeo ni a la cartilla oficial.
 
 ### Descargar
 
 | | |
 |---|---|
-| **Android** | [Descargar APK](https://github.com/mllacer27-prog/vetapet/releases/latest/download/vetapet.apk) · ábrelo en el móvil y pulsa *Instalar* (si Android lo pide, permite instalar desde esta fuente). |
-| **iPhone** | Abre [mllacer27-prog.github.io/vetapet](https://mllacer27-prog.github.io/vetapet/) en **Safari** → *Compartir* → *Añadir a pantalla de inicio*. |
-| **PC / Mac** | Abre [mllacer27-prog.github.io/vetapet](https://mllacer27-prog.github.io/vetapet/) en **Chrome o Edge** → botón *Instalar* en la barra de direcciones. |
+| **Android** | [Descargar APK](https://github.com/mllacer27-prog/vetapet/releases/latest/download/zoocarta.apk). Ábrelo en el móvil y pulsa *Instalar*; si Android lo pide, permite instalar desde esta fuente. |
+| **iPhone** | Abre [mllacer27-prog.github.io/vetapet](https://mllacer27-prog.github.io/vetapet/) en **Safari**, pulsa *Compartir* y luego *Añadir a pantalla de inicio*. |
+| **PC / Mac** | Abre [mllacer27-prog.github.io/vetapet](https://mllacer27-prog.github.io/vetapet/) en **Chrome o Edge** y pulsa *Instalar* en la barra de direcciones. |
+
+La versión web es solo de prueba: guarda los datos en el navegador sin cifrar. Para datos reales, usa la app de Android.
 
 ---
 
-## 🇬🇧 English
+## English
 
-**VetaPet** keeps everything that matters about your pets' health on your phone: vaccines, allergies, medication, routine care and an emergency card you can show or call from in two taps.
+**Zoocarta** is each animal's health record: the owner carries it, the vet signs it, and it reads in any language.
 
-- 🐶 Dogs, cats, rabbits, ferrets, birds, reptiles and more: 13 species.
-- 💉 Vaccine record with next-dose reminders.
-- 🚑 Emergency card with allergies, conditions and medication, plus one-tap call to your 24 h clinic.
-- 📍 Vets, 24 h emergency clinics, dog parks and dog-friendly beaches near you.
-- 🩺 Professional mode for vets and vet nurses: owners share a record with a temporary PIN.
-- 🔒 Your data stays on your phone and works offline.
-- 🌍 Spanish, English, French, German and Russian.
+- Vaccines, allergies, medication and routine care, with a reminder before each date.
+- Emergency card with allergies and medication, and a 2-tap call to your 24 h clinic.
+- Pet insurance details, with a reminder 30 days before expiry.
+- Vets, 24 h emergency clinics, dog parks and dog-friendly beaches near you.
+- **Zoocarta Pro** for vets and vet nurses: owners share a record with a temporary PIN and the vet signs with their registration number.
+- Your data is stored encrypted on your phone, with fingerprint or PIN lock. Works with no signal.
+- Spanish, English, French, German and Russian.
 
-> Test version (beta). Vaccine certifications are not verified yet and do not replace the EU pet passport.
+> Test version. Signatures are not yet verified with the veterinary college and do not replace the EU pet passport.
 
 ### Download
 
 | | |
 |---|---|
-| **Android** | [Download APK](https://github.com/mllacer27-prog/vetapet/releases/latest/download/vetapet.apk) · open it on your phone and tap *Install* (allow installs from this source if asked). |
-| **iPhone** | Open [mllacer27-prog.github.io/vetapet](https://mllacer27-prog.github.io/vetapet/) in **Safari** → *Share* → *Add to Home Screen*. |
-| **PC / Mac** | Open [mllacer27-prog.github.io/vetapet](https://mllacer27-prog.github.io/vetapet/) in **Chrome or Edge** → *Install* button in the address bar. |
+| **Android** | [Download APK](https://github.com/mllacer27-prog/vetapet/releases/latest/download/zoocarta.apk). Open it on your phone and tap *Install*; allow installs from this source if asked. |
+| **iPhone** | Open [mllacer27-prog.github.io/vetapet](https://mllacer27-prog.github.io/vetapet/) in **Safari**, tap *Share*, then *Add to Home Screen*. |
+| **PC / Mac** | Open [mllacer27-prog.github.io/vetapet](https://mllacer27-prog.github.io/vetapet/) in **Chrome or Edge** and click *Install* in the address bar. |
+
+The web version is for testing only: it stores data unencrypted in the browser. For real data, use the Android app.
 
 ---
 
