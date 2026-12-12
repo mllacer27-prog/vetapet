@@ -24,9 +24,9 @@
 
 | | |
 |---|---|
-| **Android** | [Descargar APK](https://github.com/mllacer27-prog/vetapet/releases/latest/download/zoocarta.apk). Ábrelo en el móvil y pulsa *Instalar*; si Android lo pide, permite instalar desde esta fuente. |
-| **iPhone** | Abre [mllacer27-prog.github.io/vetapet](https://mllacer27-prog.github.io/vetapet/) en **Safari**, pulsa *Compartir* y luego *Añadir a pantalla de inicio*. |
-| **PC / Mac** | Abre [mllacer27-prog.github.io/vetapet](https://mllacer27-prog.github.io/vetapet/) en **Chrome o Edge** y pulsa *Instalar* en la barra de direcciones. |
+| **Android** | [Descargar APK](https://github.com/mllacer27-prog/zoocarta/releases/latest/download/zoocarta.apk). Ábrelo en el móvil y pulsa *Instalar*; si Android lo pide, permite instalar desde esta fuente. |
+| **iPhone** | Abre [mllacer27-prog.github.io/zoocarta](https://mllacer27-prog.github.io/zoocarta/) en **Safari**, pulsa *Compartir* y luego *Añadir a pantalla de inicio*. |
+| **PC / Mac** | Abre [mllacer27-prog.github.io/zoocarta](https://mllacer27-prog.github.io/zoocarta/) en **Chrome o Edge** y pulsa *Instalar* en la barra de direcciones. |
 
 La versión web es solo de prueba: guarda los datos en el navegador sin cifrar. Para datos reales, usa la app de Android.
 
@@ -50,9 +50,9 @@ La versión web es solo de prueba: guarda los datos en el navegador sin cifrar. 
 
 | | |
 |---|---|
-| **Android** | [Download APK](https://github.com/mllacer27-prog/vetapet/releases/latest/download/zoocarta.apk). Open it on your phone and tap *Install*; allow installs from this source if asked. |
-| **iPhone** | Open [mllacer27-prog.github.io/vetapet](https://mllacer27-prog.github.io/vetapet/) in **Safari**, tap *Share*, then *Add to Home Screen*. |
-| **PC / Mac** | Open [mllacer27-prog.github.io/vetapet](https://mllacer27-prog.github.io/vetapet/) in **Chrome or Edge** and click *Install* in the address bar. |
+| **Android** | [Download APK](https://github.com/mllacer27-prog/zoocarta/releases/latest/download/zoocarta.apk). Open it on your phone and tap *Install*; allow installs from this source if asked. |
+| **iPhone** | Open [mllacer27-prog.github.io/zoocarta](https://mllacer27-prog.github.io/zoocarta/) in **Safari**, tap *Share*, then *Add to Home Screen*. |
+| **PC / Mac** | Open [mllacer27-prog.github.io/zoocarta](https://mllacer27-prog.github.io/zoocarta/) in **Chrome or Edge** and click *Install* in the address bar. |
 
 The web version is for testing only: it stores data unencrypted in the browser. For real data, use the Android app.
 
