@@ -2,7 +2,7 @@
 
 <h1 align="center">Zoocarta</h1>
 
-<p align="center"><b>Su salud, firmada. · Their health, signed.</b></p>
+<p align="center"><b>Su vida entera, contigo. · Their whole life, with you.</b><br>En tu móvil, en tu idioma y firmada por tu veterinario.</p>
 
 ---
 
