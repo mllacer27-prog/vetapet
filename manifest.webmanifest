@@ -1,6 +1,6 @@
 {
-  "name": "VetaPet",
-  "short_name": "VetaPet",
+  "name": "Zoocarta",
+  "short_name": "Zoocarta",
   "lang": "es",
   "description": "La salud de tus mascotas: vacunas, alergias, medicación, cuidados y urgencias.",
   "start_url": "/vetapet/",
