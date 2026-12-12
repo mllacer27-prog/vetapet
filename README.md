@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://github.com/mllacer27-prog/zoocarta/releases/latest/download/zoocarta.apk"><b>Descargar para Android</b></a> ·
   <a href="https://mllacer27-prog.github.io/zoocarta/">Versión web (iPhone y PC)</a> ·
+  <a href="https://mllacer27-prog.github.io/zoocarta/info/">Web del proyecto</a> ·
   <a href="#english">English</a>
 </p>
 
@@ -88,6 +89,8 @@ Historial de versiones en [Releases](https://github.com/mllacer27-prog/zoocarta/
 
 ## Autor
 
+Web del proyecto: [mllacer27-prog.github.io/zoocarta/info](https://mllacer27-prog.github.io/zoocarta/info/)
+
 Creado por **Miguel Llácer** · [portfolio.mllc.blog](https://portfolio.mllc.blog/)
 
 ---
@@ -104,6 +107,8 @@ Creado por **Miguel Llácer** · [portfolio.mllc.blog](https://portfolio.mllc.bl
 - **Privacy:** encrypted local database, no accounts, no server. Location is rounded to about 1 km and sent to OpenStreetMap only for the nearby search, after you agree.
 - **Download:** [Android APK](https://github.com/mllacer27-prog/zoocarta/releases/latest/download/zoocarta.apk) · [Web app for iPhone and PC](https://mllacer27-prog.github.io/zoocarta/) (test only, data not encrypted).
 - **Status:** beta. Pro signatures are not yet verified with the veterinary college and do not replace the EU pet passport or official prescriptions.
+
+Project page: [mllacer27-prog.github.io/zoocarta/info](https://mllacer27-prog.github.io/zoocarta/info/)
 
 Made by **Miguel Llácer** · [portfolio.mllc.blog](https://portfolio.mllc.blog/)
 
