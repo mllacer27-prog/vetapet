@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zoocarta · Su vida entera, contigo.</title>
+<meta name="author" content="Miguel Llácer">
+<meta name="description" content="Su vida entera, contigo. La salud de tu animal en el móvil, firmada por tu veterinario. Funciona sin cobertura. Pruébala gratis en Android, iPhone u ordenador.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zoocarta">
+<meta property="og:title" content="Zoocarta · Su vida entera, contigo.">
+<meta property="og:description" content="Su vida entera, contigo. La salud de tu animal en el móvil, firmada por tu veterinario. Funciona sin cobertura. Pruébala gratis en Android, iPhone u ordenador.">
+<meta property="og:locale" content="es_ES">
+<link rel="canonical" href="https://mllacer27-prog.github.io/zoocarta/info/">
+<link rel="alternate" hreflang="es" href="https://mllacer27-prog.github.io/zoocarta/info/?lang=es">
+<link rel="alternate" hreflang="en" href="https://mllacer27-prog.github.io/zoocarta/info/?lang=en">
+<link rel="alternate" hreflang="fr" href="https://mllacer27-prog.github.io/zoocarta/info/?lang=fr">
+<link rel="alternate" hreflang="de" href="https://mllacer27-prog.github.io/zoocarta/info/?lang=de">
+<link rel="alternate" hreflang="ru" href="https://mllacer27-prog.github.io/zoocarta/info/?lang=ru">
+<link rel="alternate" hreflang="x-default" href="https://mllacer27-prog.github.io/zoocarta/info/">
+<meta property="og:url" content="https://mllacer27-prog.github.io/zoocarta/info/">
+<meta property="og:image" content="https://mllacer27-prog.github.io/zoocarta/info/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Zoocarta: Su vida entera, contigo.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Zoocarta","url":"https://mllacer27-prog.github.io/zoocarta/info/","applicationCategory":"HealthApplication","operatingSystem":"Android, iOS, Windows, macOS","inLanguage":["es","en","fr","de","ru"],"description":"Su vida entera, contigo. La salud de tu animal en el móvil, firmada por tu veterinario. Funciona sin cobertura. Pruébala gratis en Android, iPhone u ordenador.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"Miguel Llácer","url":"https://portfolio.mllc.blog/"}}</script>
+<meta name="theme-color" content="#166534" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#0b1220);--bg2:light-dark(#f0fdf4,#0d2116);--ink:light-dark(#0f172a,#e2e8f0);--mute:light-dark(#475569,#94a3b8);
+--line:light-dark(#cbd5e1,#334155);--field:#64748b;--g:light-dark(#166534,#86efac);
+--bp:light-dark(#166534,#86efac);--bpH:light-dark(#14532d,#bbf7d0);--onBp:light-dark(#fff,#0b1220);
+--focus:light-dark(#b45309,#fcd34d);--card:light-dark(#fff,#111a2e);--err:light-dark(#991b1b,#fca5a5)}
+@supports not (color:light-dark(#000,#fff)){
+ :root{--bg:#fff;--bg2:#f0fdf4;--ink:#0f172a;--mute:#475569;--line:#cbd5e1;--g:#166534;--bp:#166534;--bpH:#14532d;--onBp:#fff;--focus:#b45309;--card:#fff;--err:#991b1b}
+ @media (prefers-color-scheme:dark){:root{--bg:#0b1220;--bg2:#0d2116;--ink:#e2e8f0;--mute:#94a3b8;--line:#334155;--g:#86efac;--bp:#86efac;--bpH:#bbf7d0;--onBp:#0b1220;--focus:#fcd34d;--card:#111a2e;--err:#fca5a5}}
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+h1,h2,h3{line-height:1.08;margin:0 0 .5em;letter-spacing:-.02em}
+h1{font-size:clamp(30px,5.6vw,54px);font-weight:800}
+h2{font-size:clamp(28px,4vw,42px);font-weight:800}
+h3{font-size:19px;line-height:1.3;letter-spacing:0;margin:0 0 .3em}
+p{margin:0 0 1em}
+.band{padding:clamp(44px,7vw,96px) max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 14px;z-index:9}
+.skip:focus{left:8px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* header */
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:10px;max-width:1180px;margin:0 auto;padding:8px max(5vw,16px);min-height:64px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px;text-decoration:none;margin-right:auto;min-height:48px;white-space:nowrap;flex:none}
+.lgo{height:38px;width:auto;display:block}
+.lgo .lg{fill:var(--lg)}.lgo .lw{fill:var(--lw)}.lgo .li{fill:var(--li)}
+:root{--lg:light-dark(#166534,#86efac);--lw:light-dark(#166534,#fff);--li:light-dark(#0f172a,#fff)}
+@supports not (color:light-dark(#000,#fff)){:root{--lg:#166534;--lw:#166534;--li:#0f172a}}
+.logo svg{flex:none}
+.wm{font-size:24px;font-weight:800;letter-spacing:-.02em;color:var(--g)}
+nav.top{display:flex;gap:4px}
+nav.top a{display:flex;align-items:center;min-height:48px;text-decoration:none;padding:0 12px;border-radius:8px;color:var(--mute);font-weight:500;font-size:15px;white-space:nowrap}
+nav.top a:hover{color:var(--ink);background:var(--bg2)}
+@media(max-width:900px){nav.top{display:none}}
+select.lang{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:0 8px;border:1px solid var(--field);border-radius:10px;background:var(--bg);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:12px;font:inherit;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;text-align:center}
+.btn.p{background:var(--bp);color:var(--onBp)}
+.btn.p:hover{background:var(--bpH)}
+.btn.o{border-color:currentColor}
+.bar .btn{min-height:44px;padding:0 14px;font-size:15px;white-space:nowrap;flex:none}
+@media(max-width:380px){.bar .btn{padding:0 10px;font-size:14px}}
+/* hero */
+.hero{background:var(--bg2)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+.lead{font-size:clamp(18px,2vw,21px);color:var(--mute);max-width:36em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 18px}
+.ctas .btn{min-height:56px}
+.ctas .btn.o,.plat .btn.o{color:var(--g)}
+.try{margin:-6px 0 18px;font-weight:600}.try a{color:var(--g);display:inline-flex;min-height:44px;align-items:center}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;padding:0;margin:0;color:var(--mute);font-size:15px}
+.facts li{display:flex;align-items:center;gap:6px}
+.facts svg{color:var(--g);flex:none}
+/* phone (always light, like the app) */
+.phone{justify-self:center;width:min(100%,340px);background:#0f172a;border-radius:44px;padding:12px;box-shadow:0 30px 60px -20px rgba(15,23,42,.45),0 0 0 1px rgba(255,255,255,.08) inset}
+.scr{background:#f8fafc;color:#0f172a;border-radius:34px;overflow:hidden;font-size:14px;line-height:1.4}
+.ab{background:#166534;color:#fff;padding:18px 14px 14px;display:flex;align-items:center;gap:10px}
+.av{width:44px;height:44px;border-radius:50%;background:#dcfce7;display:grid;place-items:center;flex:none}
+.ab b{display:block;font-size:17px}
+.ab small{opacity:.9;font-size:13px;white-space:nowrap}
+.off{margin-left:auto;font-size:11px;background:rgba(255,255,255,.18);border-radius:99px;padding:3px 7px;display:flex;gap:4px;align-items:center;white-space:nowrap;flex:none}
+.alrt{background:#fef2f2;color:#991b1b;font-weight:700;padding:9px 16px;display:flex;gap:8px;align-items:center;font-size:13.5px;border-bottom:1px solid #fca5a5}
+.recs{padding:12px;display:grid;gap:10px}
+.rec{background:#fff;border-radius:12px;padding:10px 12px 10px 14px;border:1px solid #e2e8f0;border-left-width:4px}
+.rec b{display:block;font-size:14.5px}
+.rec .d{color:#475569;font-size:13px}
+.tag{display:inline-flex;align-items:center;gap:5px;margin-top:6px;font-size:12.5px;font-weight:600;border-radius:6px;padding:3px 8px}
+.tag svg{flex:none}
+.r-vet{border-left-color:#1e3a8a}.t-vet{background:#1e3a8a;color:#fff;border:1px solid #1e3a8a}
+.r-atv{border-left-color:#6b21a8}.t-atv{background:#faf5ff;color:#6b21a8;border:1px solid #6b21a8}
+.r-own{border-left:4px dashed #64748b}.t-own{background:#f8fafc;color:#334155;border:1px dashed #64748b}
+.smp{text-align:center;color:var(--mute);font-size:13px;margin:10px 0 0}
+/* trust */
+.lv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px;list-style:none;padding:0}
+@media(max-width:760px){.lv{grid-template-columns:minmax(0,1fr)}}
+.lv li{padding:20px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.lv .tag{font-size:14px;padding:5px 10px;margin:0 0 12px}
+.lv p{color:var(--mute);margin:0;font-size:16px}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .lv .t-own{background:transparent;color:#e2e8f0;border-color:#94a3b8}:root:not([data-theme=light]) .lv .t-atv{background:#2a1440;color:#d8b4fe;border-color:#d8b4fe}:root:not([data-theme=light]) .lv .t-vet{background:#93c5fd;color:#0b1220;border-color:#93c5fd}}
+:root[data-theme=dark] .lv .t-own{background:transparent;color:#e2e8f0;border-color:#94a3b8}
+:root[data-theme=dark] .lv .t-atv{background:#2a1440;color:#d8b4fe;border-color:#d8b4fe}
+:root[data-theme=dark] .lv .t-vet{background:#93c5fd;color:#0b1220;border-color:#93c5fd}
+.note{font-size:15px;color:var(--mute);margin-top:20px;max-width:60em}
+/* audience sections */
+.sec-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:32px}
+@media(max-width:760px){.sec-h{grid-template-columns:minmax(0,1fr)}}
+.sec-h p{font-size:18px;margin:0}
+.eb{font-weight:700;font-size:15px;margin-bottom:10px;display:block}
+.own{border-top:1px solid var(--line)}
+.own .eb{color:var(--g)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px 32px;list-style:none;padding:0;margin:0}
+.grid li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
+.ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center}
+.own .ic{background:var(--bg2);color:var(--g)}
+.grid p{margin:0;color:var(--mute);font-size:16px}
+.price{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;padding:18px 22px;border-radius:16px}
+.price .btn{margin-left:auto}
+.own .price{background:var(--bg2)}
+.price strong{font-size:20px}
+.vet{background:#0f172a;color:#e2e8f0;--mute:#a8b6c9;--focus:#fcd34d;--g:#93c5fd;--bp:#1e40af;--bpH:#1e3a8a;--onBp:#fff}
+.vet .btn.p{border-color:#93c5fd}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .vet{background:#0a1530;border-block:1px solid #1e3a8a}}
+:root[data-theme=dark] .vet{background:#0a1530;border-block:1px solid #1e3a8a}
+.vet .eb{color:#93c5fd}
+.vet .ic{background:#1e293b;color:#93c5fd}
+.vet .price{background:#1e293b}
+.rural{margin-top:44px;padding-top:32px;border-top:1px solid #334155}
+.rh{font-size:24px;margin:0 0 6px}
+.rp{color:var(--mute);margin:0 0 24px}
+/* form */
+.join{background:var(--bg2)}
+.shr{display:grid;gap:12px;justify-items:start;align-content:center}#share .in{display:grid;gap:12px;justify-items:start}.ml{text-align:center}.shr .url{font-weight:600;word-break:break-all;margin:0}.shr .note{min-height:1.5em;margin:0}
+.join .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:start}
+@media(max-width:860px){.join .in{grid-template-columns:minmax(0,1fr)}}
+form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,32px);display:grid;gap:18px}
+label,legend{font-weight:600;font-size:16px}
+.f{display:grid;gap:6px}
+.hint{font-weight:400;color:var(--mute);font-size:14px}
+input[type=email],input[type=text]{font:inherit;font-size:16px;min-height:48px;padding:0 14px;border:1px solid var(--field);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
+fieldset{border:0;padding:0;margin:0}
+input[type=radio],input[type=checkbox]{width:22px;height:22px;accent-color:var(--g);flex:none;margin:0}
+.err{color:var(--err);font-size:14px;font-weight:600}
+.err:empty{display:none}
+#sb{min-height:56px}
+/* download */
+.beta{display:inline-block;font-weight:700;font-size:14px;color:light-dark(#92400e,#fcd34d);background:light-dark(#fffbeb,#3a2a08);border:1px solid light-dark(#b45309,#fcd34d);border-radius:8px;padding:4px 10px;margin-bottom:14px}
+.steps{margin:0;padding-left:1.3em;display:grid;gap:10px;color:var(--mute)}
+.steps li::marker{color:var(--g);font-weight:700}
+.dlh{max-width:760px;margin-bottom:28px}
+.plat{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.plat>li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;align-content:start;gap:14px}
+.plat h3{display:flex;align-items:center;gap:10px;margin:0;font-size:20px}
+.plat h3 svg{color:var(--g);flex:none}
+.dlb{min-height:56px;width:100%}
+.steps{font-size:16px}
+.plat .steps:has(.si){list-style:none;padding:0;counter-reset:st}
+.plat .steps:has(.si) li{display:grid;grid-template-columns:28px 24px minmax(0,1fr);gap:8px;align-items:start;color:var(--ink);counter-increment:st}
+.plat .steps:has(.si) li::before{content:counter(st);width:26px;height:26px;border-radius:50%;background:var(--bg2);color:var(--g);font-weight:800;font-size:14px;display:grid;place-items:center}
+.si{display:grid;place-items:center;height:26px;color:var(--g)}
+.url{margin:-6px 0 0;text-align:center;font-size:14px;color:var(--mute);overflow-wrap:anywhere}
+.ver{font-size:14px;color:var(--mute);margin:0}
+/* faq */
+.faq .in{max-width:820px}
+.faq details{padding:12px 0;border-top:1px solid var(--line)}
+.faq summary{font-weight:700;font-size:18px;min-height:48px;display:flex;align-items:center;cursor:pointer}
+.faq details p{color:var(--mute);margin:8px 0 4px}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+footer .au{color:var(--g);font-weight:600;display:inline-flex;min-height:44px;align-items:center}
+footer .in{align-items:center;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">Saltar al contenido</a>
+<header>
+ <div class="bar">
+  <a class="logo" href="#top"><svg class="lgo" role="img" aria-label="Zoocarta" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 413 112"><g transform="translate(4 6) scale(1.0)"><path class="lw" fill-rule="nonzero" d="M62.09 29.66Q62.28 30.15 62.57 30.63L71.99 46.65Q75.42 52.73 82.40 52.73Q84.32 52.73 86.03 52.19Q83.32 62.46 74.81 73.21Q61.73 89.73 47.64 89.73Q33.56 89.73 20.48 73.21Q8.04 57.51 8.00 42.84Q7.99 42.74 8.00 42.65L9.10 15.48Q9.17 13.66 10.52 12.42Q11.86 11.19 13.68 11.26Q15.19 11.32 16.33 12.29L31.94 25.40Q33.85 27.00 36.28 26.39Q40.50 25.33 45.60 25.15Q46.89 25.10 47.94 25.73Q48.52 26.07 49.18 26.24L62.09 29.66ZM92.0 40.79Q92.0 44.75 89.18 47.56Q86.37 50.37 82.40 50.37Q76.79 50.37 74.04 45.49L64.58 29.44Q63.72 27.97 64.15 26.33Q64.57 24.67 66.04 23.81Q67.99 22.66 70.00 23.69L86.57 32.14Q92.0 34.76 92.0 40.79ZM44.61 60.85Q43.48 60.85 42.59 61.54Q39.94 63.57 41.98 66.21L45.00 70.14Q45.27 70.49 45.61 70.75Q48.25 72.79 50.28 70.14L53.31 66.21Q54.00 65.31 54.00 64.18Q54.00 60.85 50.67 60.85H44.61ZM36.67 53.51C36.67 50.37 34.14 47.83 31.01 47.83C27.86 47.83 25.33 50.37 25.33 53.51C25.33 56.64 27.86 59.18 31.01 59.18C34.14 59.18 36.67 56.64 36.67 53.51ZM68.78 54.00C68.78 50.97 66.34 48.52 63.31 48.52C60.28 48.52 57.83 50.97 57.83 54.00C57.83 57.03 60.28 59.47 63.31 59.47C66.34 59.47 68.78 57.03 68.78 54.00ZM48.87 73.58Q48.87 72.36 47.65 72.36Q46.42 72.36 46.42 73.58V76.28Q46.42 77.97 44.83 78.35Q43.07 78.78 41.83 77.29Q41.05 76.35 40.10 77.13Q39.63 77.53 39.59 77.96Q39.55 78.40 39.94 78.87Q42.16 81.51 45.40 80.74Q46.81 80.39 47.65 79.59Q48.48 80.39 49.89 80.74Q53.13 81.51 55.34 78.87Q55.73 78.40 55.70 77.96Q55.66 77.53 55.19 77.13Q54.24 76.35 53.45 77.29Q52.22 78.78 50.46 78.35Q48.87 77.97 48.87 76.28V73.58Z"/></g><path class="li" d="M127.40 78.0H164.06V69.0H150.09C146.90 69.0 143.75 69.0 140.59 69.15C142.62 66.84 144.59 64.53 146.28 62.25L164.03 37.78V31.43H127.37V40.43H142.12C145.03 40.43 147.90 40.43 150.81 40.31C148.90 42.43 147.06 44.59 145.5 46.75L127.40 71.68Z"/><path class="li" d="M186.48 78.65C197.38 78.65 204.01 71.40 204.01 60.65C204.01 49.87 197.38 42.62 186.48 42.62C175.54 42.62 168.91 49.87 168.91 60.65C168.91 71.40 175.54 78.65 186.48 78.65ZM186.48 70.31C182.29 70.31 180.04 66.40 180.04 60.59C180.04 54.75 182.29 50.96 186.48 50.96C190.66 50.96 192.91 54.75 192.91 60.59C192.91 66.40 190.66 70.31 186.48 70.31Z"/><path class="li" d="M225.33 78.65C236.24 78.65 242.87 71.40 242.87 60.65C242.87 49.87 236.24 42.62 225.33 42.62C214.40 42.62 207.77 49.87 207.77 60.65C207.77 71.40 214.40 78.65 225.33 78.65ZM225.33 70.31C221.15 70.31 218.90 66.40 218.90 60.59C218.90 54.75 221.15 50.96 225.33 50.96C229.52 50.96 231.77 54.75 231.77 60.59C231.77 66.40 229.52 70.31 225.33 70.31Z"/><path class="lg" d="M264.19 78.65C273.19 78.65 279.22 73.81 280.32 66.0L270.25 64.37C269.60 68.15 267.53 70.31 264.32 70.31C260.13 70.31 257.75 66.59 257.75 60.59C257.75 54.56 260.13 50.96 264.32 50.96C267.53 50.96 269.53 53.06 270.22 56.71L280.28 55.03C279.19 47.43 273.10 42.62 264.19 42.62C253.25 42.62 246.63 49.87 246.63 60.65C246.63 71.40 253.25 78.65 264.19 78.65Z"/><path class="lg" d="M295.08 78.62C299.92 78.62 303.30 76.68 305.20 73.09H305.49V78.0H315.74V54.28C315.74 46.78 308.89 42.62 300.20 42.62C291.45 42.62 285.95 46.71 284.58 52.68L294.45 53.96C295.05 51.78 297.08 50.37 300.11 50.37C303.08 50.37 304.86 51.75 304.86 54.15V54.28C304.86 56.43 302.49 56.87 296.58 57.37C289.52 57.96 283.58 60.56 283.58 68.31C283.58 75.21 288.36 78.62 295.08 78.62ZM298.39 71.40C295.77 71.40 293.89 70.15 293.89 67.81C293.89 65.5 295.70 64.12 298.92 63.65C300.95 63.34 303.70 62.87 304.95 62.21V65.56C304.95 69.0 302.05 71.40 298.39 71.40Z"/><path class="lg" d="M322.19 78.0H333.09V58.93C333.09 54.75 336.06 51.93 340.09 51.93C341.40 51.93 343.37 52.15 344.40 52.5V43.0C343.50 42.78 342.34 42.62 341.31 42.62C337.47 42.62 334.40 44.84 333.15 49.43H332.78V43.06H322.19Z"/><path class="lg" d="M367.14 43.06H360.86V34.75H349.95V43.06H345.32V51.15H349.95V68.28C349.95 74.93 353.86 78.5 361.26 78.5C363.32 78.5 365.64 78.28 368.07 77.59L366.67 69.65C366.07 69.81 364.39 70.03 363.64 70.03C361.67 70.03 360.86 69.15 360.86 67.31V51.15H367.14Z"/><path class="lg" d="M381.74 78.62C386.59 78.62 389.96 76.68 391.87 73.09H392.15V78.0H402.40V54.28C402.40 46.78 395.56 42.62 386.87 42.62C378.12 42.62 372.62 46.71 371.24 52.68L381.12 53.96C381.71 51.78 383.74 50.37 386.78 50.37C389.74 50.37 391.53 51.75 391.53 54.15V54.28C391.53 56.43 389.15 56.87 383.24 57.37C376.18 57.96 370.24 60.56 370.24 68.31C370.24 75.21 375.03 78.62 381.74 78.62ZM385.06 71.40C382.43 71.40 380.56 70.15 380.56 67.81C380.56 65.5 382.37 64.12 385.59 63.65C387.62 63.34 390.37 62.87 391.62 62.21V65.56C391.62 69.0 388.71 71.40 385.06 71.40Z"/></svg></a>
+  <nav class="top" aria-label="Secciones" data-ta="navLbl">
+   <a href="#owners" data-t="navOwn">Para dueños</a>
+   <a href="#vets" data-t="navVet">Para veterinarios</a>
+   <a href="#android" data-t="navDl">Probar</a>
+   <a href="#faq" data-t="navFaq">Preguntas</a>
+  </nav>
+  <label for="lang" class="vh" data-t="langLbl">Idioma</label>
+  <select id="lang" class="lang">
+   <option value="es" lang="es" title="Español">ES</option><option value="en" lang="en" title="English">EN</option><option value="fr" lang="fr" title="Français">FR</option><option value="de" lang="de" title="Deutsch">DE</option><option value="ru" lang="ru" title="Русский">RU</option>
+  </select>
+  <a class="btn p" href="#join" data-t="navCta">Apúntate</a>
+ </div>
+</header>
+
+<main id="main">
+<section class="band hero" id="top">
+ <div class="in">
+  <div>
+   <h1 data-t="h1">Su vida entera, contigo.</h1>
+   <p class="lead" data-t="lead">En tu móvil, en tu idioma y firmada por tu veterinario.</p>
+   <div class="ctas">
+    <a class="btn p" href="#join" data-role="owner" data-t="ctaOwn">Tengo una mascota</a>
+    <a class="btn o" href="#vets" data-t="ctaVet">Soy veterinario/a o ATV</a>
+   </div>
+   <p class="try"><a href="#android" data-t="tryNow">¿Quieres verla ya? Pruébala en Android, iPhone u ordenador</a></p>
+   <ul class="facts">
+    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-t="f1">Gratis para dueños</span></li>
+    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-t="f2">Beta prevista para 2027</span></li>
+    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span aria-label="Español, English, Français, Deutsch, Русский">ES · EN · FR · DE · RU</span></li>
+   </ul>
+  </div>
+  <div>
+   <div class="phone" role="img" aria-label="Ejemplo de ficha de una mascota en Zoocarta" data-ta="phoneAlt">
+    <div class="scr" aria-hidden="true">
+     <div class="ab">
+      <div class="av"><svg width="26" height="26" viewBox="0 0 24 24" fill="#166534"><circle cx="6" cy="10" r="2.2"/><circle cx="10" cy="6" r="2.2"/><circle cx="14" cy="6" r="2.2"/><circle cx="18" cy="10" r="2.2"/><path d="M12 11c-3 0-6 4-6 6.5 0 1.5 1.2 2.5 2.7 2.5 1.2 0 2-.6 3.3-.6s2.1.6 3.3.6c1.5 0 2.7-1 2.7-2.5C18 15 15 11 12 11z"/></svg></div>
+      <div><b>Luna</b><small data-t="mSub">Perra · 4 años · 12,4 kg</small></div>
+      <span class="off"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 2l20 20M8.5 16.5a5 5 0 0 1 7 0M5 13a10 10 0 0 1 5.2-2.8M19 13a10 10 0 0 0-2-1.5M12 20h.01"/></svg><span data-t="mOff">Sin conexión</span></span>
+     </div>
+     <div class="alrt"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L1 21h22L12 2zm1 15h-2v-2h2v2zm0-4h-2V9h2v4z"/></svg><span data-t="mAl">Alergia: penicilina</span></div>
+     <div class="recs">
+      <div class="rec r-vet"><b data-t="mR1">Vacuna de la rabia</b><span class="d" data-t="mR1d">15/03/2026 · próxima en marzo de 2027</span><br><span class="tag t-vet"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="9" r="6"/><path d="M9.5 9l2 2 3-3.5M8.5 14l-1.5 7 5-2.5 5 2.5-1.5-7"/></svg><span data-t="mT1">Firmado por veterinario</span></span></div>
+      <div class="rec r-atv"><b data-t="mR2">Desparasitación interna</b><span class="d" data-t="mR2d">02/11/2026</span><br><span class="tag t-atv"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 13l2 2 4-4"/></svg><span data-t="mT2">Registrado por ATV</span></span></div>
+      <div class="rec r-own"><b data-t="mR3">Peso: 12,4 kg</b><span class="d" data-t="mR3d">08/12/2026</span><br><span class="tag t-own"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 20l4-1 10-10-3-3L5 16z"/></svg><span data-t="mT3">Anotado por el dueño · sin verificar</span></span></div>
+     </div>
+    </div>
+   </div>
+   <p class="smp" data-t="smp">Ficha de ejemplo, basada en el prototipo actual de la app.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" aria-labelledby="trust-h">
+ <div class="in">
+  <h2 id="trust-h" data-t="trH">Sabes quién escribió cada dato.</h2>
+  <p class="lead" data-t="trP">Cada registro lleva la marca de quien lo hizo: tú, un auxiliar o tu veterinario.</p>
+  <ul class="lv">
+   <li><span class="tag t-own"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 20l4-1 10-10-3-3L5 16z"/></svg><span data-t="mT3">Anotado por el dueño · sin verificar</span></span><p data-t="tr1">Lo que apuntas tú: peso, comidas, síntomas, notas. Útil, pero sin verificar.</p></li>
+   <li><span class="tag t-atv"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 13l2 2 4-4"/></svg><span data-t="mT2">Registrado por ATV</span></span><p data-t="tr2">Lo registra un auxiliar (ATV) con su nombre y su centro. Aún no lo ha firmado un veterinario.</p></li>
+   <li><span class="tag t-vet"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M9.5 9l2 2 3-3.5M8.5 14l-1.5 7 5-2.5 5 2.5-1.5-7"/></svg><span data-t="mT1">Firmado por veterinario</span></span><p data-t="tr3">Firmado por un veterinario colegiado, con su número de colegiado y su clínica.</p></li>
+  </ul>
+  <p class="note" data-t="trN">Zoocarta no sustituye al pasaporte europeo ni a los certificados oficiales: los complementa y los tiene a mano.</p>
+ </div>
+</section>
+
+<section class="band own" id="owners" aria-labelledby="own-h">
+ <div class="in">
+  <div class="sec-h">
+   <div><span class="eb" data-t="oEb">Para dueños</span><h2 id="own-h" data-t="oH">Toda la salud de tu animal, a mano cuando hace falta.</h2></div>
+   <p data-t="oP">En la consulta, de viaje o en una urgencia a medianoche. Sin papeles perdidos, aunque no haya cobertura.</p>
+  </div>
+  <ul class="grid">
+   <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><div><h3 data-t="o1h">Cartilla y recordatorios</h3><p data-t="o1">Vacunas, desparasitaciones y tratamientos de todas tus mascotas, con aviso antes de que venzan.</p></div></li>
+   <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/></svg></span><div><h3 data-t="o2h">Ficha de urgencia sin conexión</h3><p data-t="o2">Alergias, medicación y contacto de emergencia, visibles aunque no haya cobertura.</p></div></li>
+   <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 17h4v4"/></svg></span><div><h3 data-t="o3h">Tú decides quién la ve</h3><p data-t="o3">Compártela con tu veterinario con un QR o un PIN temporal. El acceso caduca solo.</p></div></li>
+   <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></span><div><h3 data-t="o4h">Tu veterinario en España, tu idioma en el móvil</h3><p data-t="o4">Español, inglés, francés, alemán y ruso. Pensada también para quien vive en España y viaja con su mascota.</p></div></li>
+   <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><circle cx="12" cy="12" r="3"/></svg></span><div><h3 data-t="o5h">Escanea la caja de la vacuna</h3><p data-t="o5">Con la cámara lees el lote y la caducidad de la etiqueta, en el propio móvil y sin internet.</p></div></li>
+   <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="7"/><path d="M12 10v3l2 2M5 4 3 6M19 4l2 2"/></svg></span><div><h3 data-t="o6h">Una alarma para cada toma</h3><p data-t="o6">Pon la hora de cada medicamento y el móvil te avisa todos los días.</p></div></li>
+   <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.5-6-10a6 6 0 0 1 12 0c0 4.5-6 10-6 10z"/><circle cx="12" cy="11" r="2"/></svg></span><div><h3 data-t="o7h">Clínicas y urgencias cerca</h3><p data-t="o7">Busca en el mapa veterinarios, urgencias 24 h y sitios para ir con tu animal, con cómo llegar.</p></div></li>
+   <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7.5-7 9-4-1.5-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><div><h3 data-t="o8h">El seguro, a mano</h3><p data-t="o8">Guarda la póliza y el teléfono de siniestros, y recibe un aviso antes de que venza.</p></div></li>
+  </ul>
+  <div class="price"><strong data-t="oPr">Gratis para dueños.</strong><span data-t="oPr2">La cartilla y la ficha de urgencia no tendrán coste. Podrás exportar o borrar tus datos cuando quieras.</span><a class="btn p" href="#join" data-role="owner" data-t="oCta">Apúntame a la beta</a></div>
+ </div>
+</section>
+
+<section class="band vet" id="vets" aria-labelledby="vet-h">
+ <div class="in">
+  <div class="sec-h">
+   <div><span class="eb pro" data-t="vEb">Zoocarta Pro · para veterinarios a domicilio, clínicas y ATV</span><h2 id="vet-h" data-t="vH">Tu consulta, también sin cobertura.</h2></div>
+   <p data-t="vP">Tus pacientes y tu firma, contigo en cada visita, aunque no haya señal. Firmas la vacuna en casa del cliente y él se va con todo en el móvil. En clínica, se usa junto a tu programa de gestión, no en su lugar.</p>
+  </div>
+  <ul class="grid">
+   <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 2l20 20M8.5 16.5a5 5 0 0 1 7 0M5 13a10 10 0 0 1 5.2-2.8M2 8.8A15 15 0 0 1 6 6.3M19 13a10 10 0 0 0-2-1.5M22 8.8a15 15 0 0 0-8.4-3.7M12 20h.01"/></svg></span><div><h3 data-t="v1h">Sin cobertura, de verdad</h3><p data-t="v1">Las fichas de tu ruta se guardan en el móvil antes de salir. Consultas y registras en un garaje, una urbanización o el campo, y todo se sincroniza al volver la señal.</p></div></li>
+   <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16v12H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg></span><div><h3 data-t="v2h">Adiós al resumen por WhatsApp</h3><p data-t="v2">Al acabar la visita, el dueño recibe en su móvil las vacunas y las pautas. Menos llamadas para preguntar lo mismo.</p></div></li>
+   <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M9 13.5L7 21l5-2.5 5 2.5-2-7.5"/></svg></span><div><h3 data-t="v3h">Tu firma, con tu número de colegiado</h3><p data-t="v3">Lo que firmas lleva tu nombre y tu número de colegiado. Lo que registra un ATV queda marcado como suyo hasta que lo firmas.</p></div></li>
+   <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><div><h3 data-t="v4h">RGPD desde el diseño</h3><p data-t="v4">Solo accedes con permiso del dueño, cada acceso queda registrado y los datos se alojarán en la Unión Europea.</p></div></li>
+  </ul>
+  <div class="rural">
+   <h3 class="rh" data-t="vRh">También para la veterinaria rural</h3><p class="rp" data-t="vRp">Para quien trabaja con ganado y caballos, en la granja y sin cobertura.</p>
+   <ul class="grid">
+   <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l9-6 9 6v11"/><path d="M9 21v-6h6v6"/></svg></span><div><h3 data-t="r1h">Explotaciones y visitas</h3><p data-t="r1">Cada granja con su código REGA, su ubicación y cómo llegar. Ves las visitas del día y las marcas como hechas.</p></div></li>
+   <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span><div><h3 data-t="r2h">Lotes y crotales</h3><p data-t="r2">Tratas el lote entero o animales concretos, identificados por crotal o microchip.</p></div></li>
+   <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><h3 data-t="r3h">Tiempos de espera</h3><p data-t="r3">Al registrar un tratamiento, te dice hasta qué día no son aptas la carne y la leche.</p></div></li>
+   <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h11a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"/><path d="M8 8h6M8 12h6"/></svg></span><div><h3 data-t="r4h">Libro de tratamientos y receta</h3><p data-t="r4">Exportas el libro en CSV para una inspección y preparas la receta. Son borradores de apoyo: no sustituyen a los documentos oficiales.</p></div></li>
+   </ul>
+  </div>
+  <div class="price"><strong data-t="vPr">La beta es gratuita.</strong><span data-t="vPr2">Buscamos veterinarios a domicilio, clínicas y ATV que quieran probarla y contarnos qué les sobra y qué les falta.</span><a class="btn p" href="#join" data-role="mvet" data-t="vCta">Quiero probarla en mis visitas</a></div>
+ </div>
+</section>
+
+<section class="band dl" id="android" aria-labelledby="dl-h">
+ <div class="in">
+  <div class="dlh">
+   <span class="beta" data-t="dBadge">Versión de prueba</span>
+   <h2 id="dl-h" data-t="dH">Pruébala ya en tu móvil o tu ordenador.</h2>
+   <p class="lead" data-t="dP">Es un prototipo para que veas cómo funciona. Guarda los datos solo en tu dispositivo, sin cuenta ni sincronización, y puede tener fallos.</p>
+  </div>
+  <ul class="plat">
+   <li><h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg><span>Android</span></h3>
+    <a class="btn p dlb" id="apk" href="#" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-t="dBtn">Descargar para Android</span></a>
+    <ol class="steps">
+     <li data-t="dS1">Pulsa el botón y abre el archivo descargado.</li>
+     <li data-t="dS2">Si Android lo pide, permite instalar apps de este origen (Ajustes › Instalar apps desconocidas).</li>
+     <li data-t="dS3">Si Google Play Protect avisa de que no reconoce la app, pulsa «Más detalles» y luego «Instalar de todas formas». Sale porque aún no está en Google Play.</li>
+    </ol>
+    <p class="ver"><span data-t="dVer">Archivo .apk · versión</span> <span id="apkv"></span></p>
+   </li>
+   <li><h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg><span>iPhone / iPad</span></h3>
+    <a class="btn o dlb pwa" href="#" rel="noopener"><span data-t="dWeb">Abrir la app web</span></a>
+    <p class="url">mllacer27-prog.github.io/zoocarta</p>
+    <ol class="steps">
+     <li><span class="si"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#007aff" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></span><span data-t="dI1">Abre el enlace en Safari (no en Chrome).</span></li>
+     <li><span class="si"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#007aff" stroke-width="2" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M6 11H5v10h14V11h-1"/></svg></span><span data-t="dI2">Pulsa Compartir: el cuadrado con la flecha hacia arriba, abajo en la pantalla.</span></li>
+     <li><span class="si"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></span><span data-t="dI3">Baja y elige «Añadir a pantalla de inicio». Pulsa «Añadir». Ya tienes el icono de Zoocarta.</span></li>
+    </ol>
+   </li>
+   <li><h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><span data-t="dPc">Ordenador</span></h3>
+    <a class="btn o dlb pwa" href="#" rel="noopener"><span data-t="dWeb">Abrir la app web</span></a>
+    <p class="url">mllacer27-prog.github.io/zoocarta</p>
+    <ol class="steps">
+     <li><span class="si"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/></svg></span><span data-t="dC1">Abre el enlace en Chrome o Edge.</span></li>
+     <li><span class="si"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 7v6M9 10l3 3 3-3"/></svg></span><span data-t="dC2">Pulsa el icono «Instalar» a la derecha de la barra de direcciones y confirma con «Instalar».</span></li>
+     <li><span class="si"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></span><span data-t="dC3">Se abre en su propia ventana y queda en el escritorio y en el menú de inicio.</span></li>
+    </ol>
+   </li>
+  </ul>
+ </div>
+</section>
+
+<section class="band join" id="join" aria-labelledby="join-h">
+ <div class="in">
+  <div>
+   <h2 id="join-h" data-t="jH">Únete a la beta.</h2>
+   <p class="lead" data-t="jP">Empezamos en 2027, con plazas limitadas. Solo te escribiremos para cosas de la beta.</p>
+   <p class="note" data-t="jN">Te apuntas escribiéndonos desde tu propio correo. Sin publicidad y sin ceder tu email a nadie; para darte de baja, basta con pedirlo.</p>
+  </div>
+  <div class="shr">
+   <a class="btn p ml" id="mO" href="mailto:migullacam@gmail.com" data-t="mOwn">Apuntarme: tengo mascota</a>
+   <a class="btn o ml" id="mV" href="mailto:migullacam@gmail.com" data-t="mVet">Apuntarme: soy veterinario/a o ATV</a>
+   <p class="note"><span data-t="mAlt">¿No se abre tu correo? Escríbenos a</span> <a href="mailto:migullacam@gmail.com">migullacam@gmail.com</a>.</p>
+   <p class="note"><span data-t="pvL">Responsable: Miguel Llácer. Finalidad: avisarte de la beta. Base: tu consentimiento, que puedes retirar cuando quieras. Solo para mayores de 14 años.</span> <a href="legal.html" data-t="pvMore">Más información</a></p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="share" aria-labelledby="share-h">
+ <div class="in">
+  <h2 id="share-h" data-t="sH">Ayúdanos a darla a conocer.</h2>
+  <p class="lead" data-t="sP">Si conoces a alguien con animales o a un veterinario a domicilio, pásale esta página.</p>
+  <div class="shr">
+   <button class="btn p" type="button" id="shb" data-t="sBtn">Compartir esta página</button>
+   <p class="url">mllacer27-prog.github.io/zoocarta/info</p>
+   <p class="note" id="sho" role="status" aria-live="polite"></p>
+  </div>
+ </div>
+</section>
+
+<section class="band faq" id="faq" aria-labelledby="faq-h">
+ <div class="in">
+  <h2 id="faq-h" data-t="qH">Preguntas frecuentes</h2>
+  <details><summary data-t="q1">¿Cuánto cuesta?</summary><p data-t="a1">Para dueños, la cartilla y la ficha de urgencia son gratis. Para veterinarios y ATV a título individual, también. Los veterinarios a domicilio y las clínicas tendrán un plan de pago, cuyo precio cerraremos con quienes participen en la beta. La beta es gratuita.</p></details>
+  <details><summary data-t="q6">¿Y si mi veterinario no usa Zoocarta?</summary><p data-t="a6">Puedes usarla igual: anotas tú las vacunas y tratamientos, y quedan marcados como «Anotado por el dueño». Cuando tu veterinario se una, podrá firmarlos. Si quieres que esté en la beta, pásale esta página.</p></details>
+  <details><summary data-t="q2">¿Cuándo podré usarla?</summary><p data-t="a2">Queremos abrir una beta cerrada en España en 2027. Las plazas son limitadas: las daremos por orden de inscripción y por zona, y te avisaremos con fecha concreta.</p></details>
+  <details><summary data-t="q3">¿Tengo que cambiar el programa de mi clínica?</summary><p data-t="a3">No. Zoocarta se usa junto a tu programa de gestión actual, no en su lugar.</p></details>
+  <details><summary data-t="q4">¿Es un documento oficial?</summary><p data-t="a4">No. Lo firmado lleva la firma trazable del veterinario, pero no sustituye al pasaporte europeo ni a los certificados oficiales.</p></details>
+  <details><summary data-t="q5">¿Dónde estarán mis datos?</summary><p data-t="a5">En servidores de la Unión Europea. Tú decides quién ve la ficha de tu mascota, el acceso caduca solo y puedes exportar o borrar tus datos. Lo que registre tu clínica lo conserva ella el tiempo que exige la ley.</p></details>
+ </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:28px">
+ <div class="in">
+  <span>© 2026 Zoocarta · <span data-t="ftBy">Creada por</span> <a href="https://portfolio.mllc.blog/" target="_blank" rel="noopener" class="au">Miguel Llácer</a></span>
+  <span><span data-t="ftC">Contacto:</span> <a href="mailto:migullacam@gmail.com">migullacam@gmail.com</a> · <a href="legal.html" data-t="lgl">Aviso legal y privacidad</a></span>
+ </div>
+</footer>
+
+<script>
+{
+/* APK de la beta para Android: idealmente un enlace estable a la última versión */
+/* Enlace estable cuando exista el repo: https://github.com/mllacer27-prog/zoocarta/releases/latest/download/zoocarta.apk (Zoocarta 1.5.2) */
+const APK_URL = "https://github.com/mllacer27-prog/zoocarta/releases/latest/download/zoocarta.apk";
+const APK_VER = "1.5.2";
+/* App web (iPhone y ordenador): https://mllacer27-prog.github.io/zoocarta/ — vacío oculta esas tarjetas */
+const PWA_URL = "https://mllacer27-prog.github.io/zoocarta/";
+
+const T={
+es:{},
+en:{o5h:"Scan the vaccine box",o5:"Use the camera to read the batch number and expiry date from the label, on your phone and without internet.",o6h:"An alarm for every dose",o6:"Set the time for each medicine and your phone reminds you every day.",o7h:"Vets and emergency care nearby",o7:"Find vets, 24 h emergency care and places to go with your animal on the map, with directions.",o8h:"Your insurance, at hand",o8:"Keep the policy and claims number with you, and get a reminder before it expires.",vRh:"For farm and equine vets too",vRp:"For vets working with livestock and horses, on the farm and with no signal.",r1h:"Holdings and visits",r1:"Each farm with its holding code, location and directions. See today's visits and mark them as done.",r2h:"Groups and ear tags",r2:"Treat the whole group or individual animals, identified by ear tag or microchip.",r3h:"Withdrawal periods",r3:"When you record a treatment, it tells you until which day meat and milk are not fit for consumption.",r4h:"Treatment log and prescription",r4:"Export the log as CSV for an inspection and draft the prescription. These are working drafts: they do not replace official documents.",ftBy:"Created by",tryNow:"Want to see it now? Try it on Android, iPhone or computer",dH:"Try it now on your phone or computer.",dP:"It's a prototype so you can see how it works. It stores data only on your device, with no account or syncing, and it may have bugs.",dBtn:"Download for Android",dWeb:"Open the web app",dPc:"Computer",dI1:"Open the link in Safari (not Chrome).",dI2:"Tap Share: the square with the up arrow at the bottom of the screen.",dI3:"Scroll down and choose \"Add to Home Screen\". Tap \"Add\". The Zoocarta icon is now on your home screen.",dC1:"Open the link in Chrome or Edge.",dC2:"Click the \"Install\" icon at the right of the address bar and confirm with \"Install\".",dC3:"It opens in its own window and stays on your desktop and Start menu.",navDl:"Try it",dBadge:"Test version",dVer:".apk file · version",dS1:"Tap the button and open the downloaded file.",dS2:"If Android asks, allow installing apps from this source (Settings › Install unknown apps).",dS3:"If Google Play Protect says it doesn't recognise the app, tap \"More details\" and then \"Install anyway\". This appears because it isn't on Google Play yet.",skip:"Skip to content",navLbl:"Sections",navOwn:"For owners",navVet:"For vets",navFaq:"FAQ",langLbl:"Language",navCta:"Join",
+title:"Zoocarta · Their whole life, with you.",
+h1:"Their whole life, with you.",lead:"On your phone, in your language, and signed by your vet.",
+ctaOwn:"I have a pet",ctaVet:"I'm a vet or vet nurse",f1:"Free for owners",f2:"Beta planned for 2027",
+phoneAlt:"Example of a pet record in Zoocarta",mSub:"Dog · 4 years · 12.4 kg",mOff:"No signal",mAl:"Allergy: penicillin",mR1:"Rabies vaccination",mR1d:"15/03/2026 · next due March 2027",mT1:"Signed by a vet",mR2:"Worming treatment",mR2d:"02/11/2026",mT2:"Recorded by a vet nurse",mR3:"Weight: 12.4 kg",mR3d:"08/12/2026",mT3:"Added by the owner · not verified",smp:"Sample record, based on the app's current prototype.",
+trH:"You know who wrote every entry.",trP:"Each record shows who made it: you, a vet nurse or your vet.",
+tr1:"What you note yourself: weight, food, symptoms, notes. Useful, but not verified.",tr2:"Recorded by a vet nurse with their name and practice. Not yet signed by a vet.",tr3:"Signed by a registered vet, with their professional registration number and practice.",
+trN:"Zoocarta does not replace the EU pet passport or official certificates: it complements them and keeps them at hand.",
+oEb:"For owners",oH:"Your animal's health, at hand when you need it.",oP:"At the vet, on a trip or in an emergency at midnight. No lost paperwork, even with no signal.",
+o1h:"Records and reminders",o1:"Vaccinations, worming and treatments for all your pets, with a reminder before they're due.",
+o2h:"Offline emergency card",o2:"Allergies, medication and emergency contact, visible even with no signal.",
+o3h:"You decide who sees it",o3:"Share it with your vet using a QR code or a temporary PIN. Access expires on its own.",
+o4h:"Your Spanish vet, in your language",o4:"Spanish, English, French, German and Russian. Also designed for people who live in Spain and travel with their pet.",
+oPr:"Free for owners.",oPr2:"The health record and emergency card will be free. You'll be able to export or delete your data whenever you like.",oCta:"Add me to the beta",
+vEb:"Zoocarta Pro · for home-visit vets, practices and vet nurses",vH:"Your practice, even without signal.",vP:"Your patients and your signature, with you on every visit, even with no signal. Sign the vaccine at the client's home and they leave with everything on their phone. In a practice, it works alongside your management software, not instead of it.",
+v1h:"Truly offline",v1:"Your round's records are saved to your phone before you set off. Look up and record in a garage, a housing estate or the countryside, and it all syncs when signal returns.",
+v2h:"No more WhatsApp summaries",v2:"When the visit ends, the owner gets vaccinations and instructions on their phone. Fewer calls asking the same thing.",
+v3h:"Your signature, with your registration number",v3:"What you sign carries your name and registration number. What a vet nurse records is marked as theirs until you sign it.",
+v4h:"GDPR by design",v4:"Access only with the owner's permission, every access is logged, and data will be hosted in the European Union.",
+vPr:"The beta is free.",vPr2:"We're looking for home-visit vets, practices and vet nurses who want to try it and tell us what's missing.",vCta:"I want to try it on my rounds",
+jH:"Join the beta.",jP:"We're starting in 2027, with limited places. We'll only write to you about the beta.",jN:"No advertising and we never share your email. Every email has an unsubscribe link.",
+lEm:"Your email",lRole:"I am…",rOwn:"A pet owner",rMvet:"A home-visit vet",rCvet:"A practice vet",rAtv:"A vet nurse",rCli:"A practice manager",lTown:"Town",opt:"(optional, so we can tell you when there's a place in your area)",
+c1:"I am 14 or over, I have read the basic privacy information and I agree that Zoocarta may use my email to tell me about the beta.",c2:"You may also contact me for a short interview about the app (optional).",send:"Join the beta",
+pS:"Basic privacy information",pR:"Controller",pF:"Purpose",pFv:"To let you know when the beta opens and, if you tick the box, to invite you to an interview.",pB:"Legal basis",pBv:"Your consent, which you can withdraw at any time without affecting what came before.",pD:"Recipients",pDv:"We do not pass your data to third parties. Only the providers that host this form and send the emails process it, on our behalf.",pT:"Transfers",pC:"Retention",pCv:"Until you unsubscribe or, at most, 12 months after the beta opens in your area. If we haven't opened it by 31/12/2027, we will delete your data on that date.",pDe:"Your rights",pDev:"Access, rectification, erasure, objection, restriction and portability, by writing to",pAepd:"You can also lodge a complaint with the Spanish Data Protection Agency, the AEPD (aepd.es).",
+okH:"Done! You're on the list.",okP:"We'll let you know when there's a place in your area. No advertising.",
+qH:"Frequently asked questions",q1:"How much does it cost?",a1:"For owners, the health record and emergency card are free. For individual vets and vet nurses, too. Home-visit vets and practices will have a paid plan, priced together with the beta participants. The beta is free.",
+q6:"What if my vet doesn't use Zoocarta?",a6:"You can still use it: you add vaccinations and treatments yourself, and they're marked \"Added by the owner\". When your vet joins, they can sign them. If you'd like them in the beta, send them this page.",
+q2:"When can I use it?",a2:"We plan to open a closed beta in Spain in 2027. Places are limited: we'll give them out in order of sign-up and by area, and tell you the exact date.",
+q3:"Do I have to change my practice's software?",a3:"No. Zoocarta works alongside your current management software, not instead of it.",
+q4:"Is it an official document?",a4:"No. Signed records carry the vet's traceable signature, but they do not replace the EU pet passport or official certificates.",
+q5:"Where will my data be?",a5:"On servers in the European Union. You decide who sees your pet's record, access expires on its own, and you can export or delete your data. What your practice records is kept by them for as long as the law requires.",
+ftC:"Contact:",eEm:"Please enter a valid email.",eC1:"Please tick this box so we can write to you.",eSend:"It couldn't be sent. Please try again in a moment.",pend:"to be confirmed",xIn:"We do not transfer your data outside the EU.",xOut:"Some providers may process data outside the EU, with European Commission standard contractual clauses.",jN:"You sign up by emailing us from your own address. No advertising and we never pass your email on; to leave the list, just ask.",mOwn:"Sign up: I have a pet",mVet:"Sign up: I'm a vet or vet nurse",mAlt:"Email app not opening? Write to",pvL:"Controller: Miguel Llácer. Purpose: to tell you about the beta. Legal basis: your consent, which you can withdraw at any time. Ages 14 and over only.",pvMore:"More information",lgl:"Legal notice and privacy",mSubO:"Zoocarta beta: pet owner",mSubV:"Zoocarta beta: vet professional",mBody:"Hi, I'd like to join the Zoocarta beta.\n\nTown (optional): \n\nI agree that you use this email only to tell me about the beta.",sH:"Help us spread the word.",sP:"If you know someone with animals, or a vet who does home visits, send them this page.",sBtn:"Share this page",sOk:"Link copied.",prev:"Preview: this copy of the page doesn't store sign-ups yet."},
+fr:{o5h:"Scannez la boîte du vaccin",o5:"Avec l'appareil photo, lisez le lot et la date de péremption sur l'étiquette, directement sur le téléphone et sans internet.",o6h:"Une alarme pour chaque prise",o6:"Indiquez l'heure de chaque médicament et le téléphone vous prévient chaque jour.",o7h:"Cliniques et urgences à proximité",o7:"Trouvez sur la carte des vétérinaires, des urgences 24 h/24 et des lieux où aller avec votre animal, avec l'itinéraire.",o8h:"L'assurance, à portée de main",o8:"Gardez la police et le numéro de sinistres, et recevez un rappel avant l'échéance.",vRh:"Aussi pour la médecine vétérinaire rurale",vRp:"Pour celles et ceux qui travaillent avec le bétail et les chevaux, à la ferme et sans réseau.",r1h:"Exploitations et visites",r1:"Chaque ferme avec son code d'exploitation, sa position et l'itinéraire. Vous voyez les visites du jour et les marquez comme faites.",r2h:"Lots et boucles",r2:"Traitez tout le lot ou des animaux précis, identifiés par boucle auriculaire ou puce.",r3h:"Temps d'attente",r3:"À l'enregistrement d'un traitement, l'application indique jusqu'à quel jour la viande et le lait ne sont pas consommables.",r4h:"Registre des traitements et ordonnance",r4:"Exportez le registre en CSV pour un contrôle et préparez l'ordonnance. Ce sont des brouillons de travail : ils ne remplacent pas les documents officiels.",ftBy:"Créée par",tryNow:"Envie de la voir maintenant ? Essayez-la sur Android, iPhone ou ordinateur",dH:"Essayez-la dès maintenant sur votre téléphone ou votre ordinateur.",dP:"C'est un prototype pour vous montrer son fonctionnement. Les données restent uniquement sur votre appareil, sans compte ni synchronisation, et il peut y avoir des bugs.",dBtn:"Télécharger pour Android",dWeb:"Ouvrir l'application web",dPc:"Ordinateur",dI1:"Ouvrez le lien dans Safari (pas dans Chrome).",dI2:"Appuyez sur Partager : le carré avec la flèche vers le haut, en bas de l'écran.",dI3:"Faites défiler et choisissez « Sur l'écran d'accueil ». Appuyez sur « Ajouter ». L'icône Zoocarta est prête.",dC1:"Ouvrez le lien dans Chrome ou Edge.",dC2:"Cliquez sur l'icône « Installer » à droite de la barre d'adresse et confirmez avec « Installer ».",dC3:"Elle s'ouvre dans sa propre fenêtre et reste sur le bureau et dans le menu Démarrer.",navDl:"Essayer",dBadge:"Version de test",dVer:"Fichier .apk · version",dS1:"Appuyez sur le bouton et ouvrez le fichier téléchargé.",dS2:"Si Android le demande, autorisez l'installation d'applications depuis cette source (Paramètres › Installer des applis inconnues).",dS3:"Si Google Play Protect indique ne pas reconnaître l'application, appuyez sur « Plus de détails » puis « Installer quand même ». Ce message apparaît car elle n'est pas encore sur Google Play.",skip:"Aller au contenu",navLbl:"Sections",navOwn:"Propriétaires",navVet:"Vétérinaires",navFaq:"Questions",langLbl:"Langue",navCta:"S'inscrire",
+title:"Zoocarta · Toute sa vie, avec vous.",
+h1:"Toute sa vie, avec vous.",lead:"Sur votre téléphone, dans votre langue et signée par votre vétérinaire.",
+ctaOwn:"J'ai un animal",ctaVet:"Je suis vétérinaire ou ASV",f1:"Gratuit pour les propriétaires",f2:"Bêta prévue pour 2027",
+phoneAlt:"Exemple de fiche d'un animal dans Zoocarta",mSub:"Chienne · 4 ans · 12,4 kg",mOff:"Hors ligne",mAl:"Allergie : pénicilline",mR1:"Vaccin contre la rage",mR1d:"15/03/2026 · rappel en mars 2027",mT1:"Signé par un vétérinaire",mR2:"Vermifugation",mR2d:"02/11/2026",mT2:"Enregistré par l'ASV",mR3:"Poids : 12,4 kg",mR3d:"08/12/2026",mT3:"Noté par le propriétaire · non vérifié",smp:"Fiche d'exemple, basée sur le prototype actuel de l'application.",
+trH:"Vous savez qui a écrit chaque information.",trP:"Chaque entrée porte la marque de son auteur : vous, un auxiliaire ou votre vétérinaire.",
+tr1:"Ce que vous notez vous-même : poids, repas, symptômes, notes. Utile, mais non vérifié.",tr2:"Enregistré par un auxiliaire vétérinaire, avec son nom et sa clinique. Pas encore signé par un vétérinaire.",tr3:"Signé par un vétérinaire inscrit à l'Ordre, avec son numéro et sa clinique.",
+trN:"Zoocarta ne remplace ni le passeport européen pour animaux de compagnie ni les certificats officiels : elle les complète et les garde à portée de main.",
+oEb:"Pour les propriétaires",oH:"Toute la santé de votre animal, à portée de main quand il le faut.",oP:"Chez le vétérinaire, en voyage ou lors d'une urgence à minuit. Plus de papiers perdus, même sans réseau.",
+o1h:"Carnet et rappels",o1:"Vaccins, vermifuges et traitements de tous vos animaux, avec un rappel avant l'échéance.",
+o2h:"Fiche d'urgence hors ligne",o2:"Allergies, médicaments et contact d'urgence, visibles même sans réseau.",
+o3h:"Vous décidez qui la voit",o3:"Partagez-la avec votre vétérinaire grâce à un QR code ou un code PIN temporaire. L'accès expire tout seul.",
+o4h:"Votre vétérinaire en Espagne, dans votre langue",o4:"Espagnol, anglais, français, allemand et russe. Pensée aussi pour celles et ceux qui vivent en Espagne et voyagent avec leur animal.",
+oPr:"Gratuit pour les propriétaires.",oPr2:"Le carnet et la fiche d'urgence seront gratuits. Vous pourrez exporter ou supprimer vos données quand vous voulez.",oCta:"M'inscrire à la bêta",
+vEb:"Zoocarta Pro · pour les vétérinaires à domicile, cliniques et ASV",vH:"Votre cabinet, même sans réseau.",vP:"Vos patients et votre signature, avec vous à chaque visite, même sans réseau. Signez le vaccin chez le client : il repart avec tout sur son téléphone. En clinique, elle s'utilise avec votre logiciel de gestion, pas à sa place.",
+v1h:"Vraiment hors ligne",v1:"Les fiches de votre tournée sont enregistrées sur votre téléphone avant de partir. Consultez et enregistrez dans un garage, une résidence ou à la campagne : tout se synchronise au retour du réseau.",
+v2h:"Fini les résumés par WhatsApp",v2:"À la fin de la visite, le propriétaire reçoit sur son téléphone les vaccins et les consignes. Moins d'appels pour reposer les mêmes questions.",
+v3h:"Votre signature, avec votre numéro d'Ordre",v3:"Ce que vous signez porte votre nom et votre numéro d'Ordre. Ce qu'enregistre un ASV est marqué à son nom jusqu'à votre signature.",
+v4h:"RGPD dès la conception",v4:"Accès uniquement avec l'accord du propriétaire, chaque accès est enregistré et les données seront hébergées dans l'Union européenne.",
+vPr:"La bêta est gratuite.",vPr2:"Nous cherchons des vétérinaires à domicile, des cliniques et des ASV pour la tester et nous dire ce qui manque.",vCta:"Je veux l'essayer en tournée",
+jH:"Rejoignez la bêta.",jP:"Nous commençons en 2027, avec des places limitées. Nous ne vous écrirons qu'au sujet de la bêta.",jN:"Pas de publicité et votre adresse e-mail n'est jamais cédée. Chaque e-mail contient un lien de désinscription.",
+lEm:"Votre adresse e-mail",lRole:"Je suis…",rOwn:"Propriétaire d'un animal",rMvet:"Vétérinaire à domicile",rCvet:"Vétérinaire en clinique",rAtv:"ASV / auxiliaire",rCli:"Responsable de clinique",lTown:"Commune",opt:"(facultatif, pour vous prévenir quand il y aura une place dans votre zone)",
+c1:"J'ai 14 ans ou plus, j'ai lu les informations de base sur la confidentialité et j'accepte que Zoocarta utilise mon adresse e-mail pour me prévenir de la bêta.",c2:"J'accepte aussi que vous me contactiez pour un court entretien sur l'application (facultatif).",send:"Rejoindre la bêta",
+pS:"Informations de base sur la confidentialité",pR:"Responsable du traitement",pF:"Finalité",pFv:"Vous prévenir à l'ouverture de la bêta et, si vous cochez la case, vous inviter à un entretien.",pB:"Base légale",pBv:"Votre consentement, que vous pouvez retirer à tout moment sans effet sur ce qui précède.",pD:"Destinataires",pDv:"Nous ne cédons pas vos données à des tiers. Seuls les prestataires qui hébergent ce formulaire et envoient les e-mails les traitent, pour notre compte.",pT:"Transferts",pC:"Durée de conservation",pCv:"Jusqu'à votre désinscription ou, au plus tard, 12 mois après l'ouverture de la bêta dans votre zone. Si elle n'a pas ouvert avant le 31/12/2027, nous supprimerons vos données à cette date.",pDe:"Vos droits",pDev:"Droits d'accès, de rectification, d'effacement, d'opposition, à la limitation et à la portabilité, en écrivant à",pAepd:"Vous pouvez aussi introduire une réclamation auprès de l'autorité espagnole de protection des données, l'AEPD (aepd.es).",
+okH:"C'est fait ! Votre inscription est enregistrée.",okP:"Nous vous préviendrons quand il y aura une place dans votre zone. Pas de publicité.",
+qH:"Questions fréquentes",q1:"Combien ça coûte ?",a1:"Pour les propriétaires, le carnet et la fiche d'urgence sont gratuits. Pour les vétérinaires et ASV à titre individuel aussi. Les vétérinaires à domicile et les cliniques auront une offre payante, dont le prix sera fixé avec les participants de la bêta. La bêta est gratuite.",
+q6:"Et si mon vétérinaire n'utilise pas Zoocarta ?",a6:"Vous pouvez l'utiliser quand même : vous notez vous-même les vaccins et traitements, marqués « Noté par le propriétaire ». Quand votre vétérinaire la rejoindra, il pourra les signer. Pour qu'il participe à la bêta, envoyez-lui cette page.",
+q2:"Quand pourrai-je l'utiliser ?",a2:"Nous prévoyons d'ouvrir une bêta fermée en Espagne en 2027. Les places sont limitées : elles seront attribuées par ordre d'inscription et par zone, et nous vous donnerons la date exacte.",
+q3:"Dois-je changer le logiciel de ma clinique ?",a3:"Non. Zoocarta s'utilise avec votre logiciel de gestion actuel, pas à sa place.",
+q4:"Est-ce un document officiel ?",a4:"Non. Les entrées signées portent la signature traçable du vétérinaire, mais ne remplacent ni le passeport européen ni les certificats officiels.",
+q5:"Où seront mes données ?",a5:"Sur des serveurs dans l'Union européenne. Vous décidez qui voit la fiche de votre animal, l'accès expire tout seul et vous pouvez exporter ou supprimer vos données. Ce qu'enregistre votre clinique est conservé par elle aussi longtemps que la loi l'exige.",
+ftC:"Contact :",eEm:"Saisissez une adresse e-mail valide.",eC1:"Cochez cette case pour que nous puissions vous écrire.",eSend:"L'envoi a échoué. Réessayez dans un instant.",pend:"à confirmer",xIn:"Nous ne transférons pas vos données hors de l'UE.",xOut:"Certains prestataires peuvent traiter les données hors de l'UE, avec les clauses contractuelles types de la Commission européenne.",jN:"Vous vous inscrivez en nous écrivant depuis votre propre adresse. Pas de publicité et votre email n'est jamais cédé ; pour vous désinscrire, il suffit de le demander.",mOwn:"M'inscrire : j'ai un animal",mVet:"M'inscrire : je suis vétérinaire ou ASV",mAlt:"Votre messagerie ne s'ouvre pas ? Écrivez-nous à",pvL:"Responsable : Miguel Llácer. Finalité : vous prévenir de la bêta. Base légale : votre consentement, que vous pouvez retirer à tout moment. Réservé aux 14 ans et plus.",pvMore:"En savoir plus",lgl:"Mentions légales et confidentialité",mSubO:"Bêta Zoocarta : propriétaire",mSubV:"Bêta Zoocarta : professionnel vétérinaire",mBody:"Bonjour, je souhaite rejoindre la bêta de Zoocarta.\n\nCommune (facultatif) : \n\nJ'accepte que vous utilisiez cet email uniquement pour me prévenir de la bêta.",sH:"Aidez-nous à la faire connaître.",sP:"Si vous connaissez quelqu'un qui a des animaux, ou un vétérinaire qui se déplace à domicile, envoyez-lui cette page.",sBtn:"Partager cette page",sOk:"Lien copié.",prev:"Aperçu : cette copie de la page n'enregistre pas encore les inscriptions."},
+de:{o5h:"Impfstoffpackung scannen",o5:"Mit der Kamera lesen Sie Charge und Verfallsdatum vom Etikett – direkt auf dem Handy, ohne Internet.",o6h:"Ein Wecker für jede Gabe",o6:"Legen Sie die Uhrzeit für jedes Medikament fest, und Ihr Handy erinnert Sie täglich.",o7h:"Praxen und Notdienst in der Nähe",o7:"Finden Sie auf der Karte Tierärzte, 24-h-Notdienste und Orte für Ausflüge mit Ihrem Tier – mit Wegbeschreibung.",o8h:"Die Versicherung griffbereit",o8:"Speichern Sie Police und Schadennummer und erhalten Sie vor Ablauf eine Erinnerung.",vRh:"Auch für Nutztier- und Pferdepraxis",vRp:"Für alle, die mit Nutztieren und Pferden arbeiten – im Stall und ohne Netz.",r1h:"Betriebe und Besuche",r1:"Jeder Betrieb mit Registriernummer, Standort und Wegbeschreibung. Sie sehen die heutigen Besuche und haken sie ab.",r2h:"Gruppen und Ohrmarken",r2:"Behandeln Sie die ganze Gruppe oder einzelne Tiere, erkannt an Ohrmarke oder Mikrochip.",r3h:"Wartezeiten",r3:"Beim Eintragen einer Behandlung zeigt die App, bis zu welchem Tag Fleisch und Milch nicht verkehrsfähig sind.",r4h:"Behandlungsbuch und Rezept",r4:"Exportieren Sie das Buch als CSV für eine Kontrolle und bereiten Sie das Rezept vor. Das sind Arbeitsentwürfe: Sie ersetzen keine amtlichen Dokumente.",ftBy:"Erstellt von",tryNow:"Gleich ansehen? Auf Android, iPhone oder Computer testen",dH:"Jetzt auf Handy oder Computer ausprobieren.",dP:"Es ist ein Prototyp, damit Sie sehen, wie die App funktioniert. Die Daten bleiben nur auf Ihrem Gerät, ohne Konto und ohne Synchronisierung, und es kann Fehler geben.",dBtn:"Für Android herunterladen",dWeb:"Web-App öffnen",dPc:"Computer",dI1:"Öffnen Sie den Link in Safari (nicht in Chrome).",dI2:"Tippen Sie auf „Teilen“: das Quadrat mit dem Pfeil nach oben, unten am Bildschirm.",dI3:"Scrollen Sie nach unten und wählen Sie „Zum Home-Bildschirm“. Tippen Sie auf „Hinzufügen“. Fertig ist das Zoocarta-Symbol.",dC1:"Öffnen Sie den Link in Chrome oder Edge.",dC2:"Klicken Sie rechts in der Adressleiste auf das Symbol „Installieren“ und bestätigen Sie mit „Installieren“.",dC3:"Die App öffnet sich in einem eigenen Fenster und bleibt auf dem Desktop und im Startmenü.",navDl:"Testen",dBadge:"Testversion",dVer:".apk-Datei · Version",dS1:"Tippen Sie auf die Schaltfläche und öffnen Sie die heruntergeladene Datei.",dS2:"Wenn Android fragt, erlauben Sie die Installation aus dieser Quelle (Einstellungen › Unbekannte Apps installieren).",dS3:"Wenn Google Play Protect meldet, dass es die App nicht kennt, tippen Sie auf „Weitere Details“ und dann auf „Trotzdem installieren“. Der Hinweis erscheint, weil die App noch nicht bei Google Play ist.",skip:"Zum Inhalt springen",navLbl:"Bereiche",navOwn:"Für Tierhalter",navVet:"Für Tierärzte",navFaq:"Fragen",langLbl:"Sprache",navCta:"Anmelden",
+title:"Zoocarta · Sein ganzes Leben, bei Ihnen.",
+h1:"Sein ganzes Leben, bei Ihnen.",lead:"Auf Ihrem Handy, in Ihrer Sprache und von Ihrer Tierarztpraxis unterschrieben.",
+ctaOwn:"Ich habe ein Haustier",ctaVet:"Ich bin Tierärztin/-arzt oder TFA",f1:"Kostenlos für Tierhalter",f2:"Beta für 2027 geplant",
+phoneAlt:"Beispiel eines Tierprofils in Zoocarta",mSub:"Hündin · 4 Jahre · 12,4 kg",mOff:"Offline",mAl:"Allergie: Penicillin",mR1:"Tollwutimpfung",mR1d:"15.03.2026 · nächste im März 2027",mT1:"Tierärztlich unterschrieben",mR2:"Entwurmung",mR2d:"02.11.2026",mT2:"Von TFA eingetragen",mR3:"Gewicht: 12,4 kg",mR3d:"08.12.2026",mT3:"Vom Halter notiert · ungeprüft",smp:"Beispielprofil, basierend auf dem aktuellen Prototyp der App.",
+trH:"Sie sehen, wer welchen Eintrag gemacht hat.",trP:"Jeder Eintrag zeigt, von wem er stammt: von Ihnen, einer TFA oder Ihrer Tierarztpraxis.",
+tr1:"Was Sie selbst notieren: Gewicht, Futter, Symptome, Notizen. Nützlich, aber nicht geprüft.",tr2:"Von einer TFA mit Namen und Praxis eingetragen. Noch nicht tierärztlich unterschrieben.",tr3:"Unterschrieben von einer approbierten Tierärztin oder einem Tierarzt, mit Kammernummer und Praxis.",
+trN:"Zoocarta ersetzt weder den EU-Heimtierausweis noch amtliche Bescheinigungen: Es ergänzt sie und hält sie griffbereit.",
+oEb:"Für Tierhalter",oH:"Die Gesundheit Ihres Tieres – griffbereit, wenn es darauf ankommt.",oP:"In der Praxis, auf Reisen oder im Notfall um Mitternacht. Keine verlorenen Papiere, auch ohne Netz.",
+o1h:"Impfungen und Erinnerungen",o1:"Impfungen, Entwurmungen und Behandlungen all Ihrer Tiere, mit Erinnerung vor dem Fälligkeitsdatum.",
+o2h:"Notfallkarte ohne Netz",o2:"Allergien, Medikamente und Notfallkontakt – auch ohne Empfang sichtbar.",
+o3h:"Sie entscheiden, wer sie sieht",o3:"Teilen Sie sie per QR-Code oder befristeter PIN mit Ihrer Praxis. Der Zugang läuft von selbst ab.",
+o4h:"Ihre Tierärztin in Spanien – in Ihrer Sprache",o4:"Spanisch, Englisch, Französisch, Deutsch und Russisch. Auch gedacht für alle, die in Spanien leben und mit ihrem Tier reisen.",
+oPr:"Kostenlos für Tierhalter.",oPr2:"Gesundheitsakte und Notfallkarte bleiben kostenlos. Sie können Ihre Daten jederzeit exportieren oder löschen.",oCta:"Für die Beta anmelden",
+vEb:"Zoocarta Pro · für mobile Tierärzte, Praxen und TFA",vH:"Ihre Praxis – auch ohne Netz.",vP:"Ihre Patienten und Ihre Unterschrift, bei jedem Besuch dabei – auch ohne Netz. Sie unterschreiben die Impfung direkt beim Kunden, und der Halter hat danach alles auf dem Handy. In der Praxis läuft Zoocarta Pro neben Ihrer Praxissoftware, nicht an ihrer Stelle.",
+v1h:"Wirklich offline",v1:"Die Akten Ihrer Tour werden vor der Abfahrt auf dem Handy gespeichert. Nachschlagen und eintragen in der Garage, in der Urbanisation oder auf dem Land – synchronisiert wird, sobald wieder Netz da ist.",
+v2h:"Schluss mit Zusammenfassungen per WhatsApp",v2:"Nach dem Besuch erhalten die Halter Impfungen und Anweisungen auf ihr Handy. Weniger Anrufe mit denselben Fragen.",
+v3h:"Ihre Unterschrift, mit Ihrer Kammernummer",v3:"Was Sie unterschreiben, trägt Ihren Namen und Ihre Kammernummer. Was eine TFA einträgt, bleibt als ihr Eintrag markiert, bis Sie unterschreiben.",
+v4h:"DSGVO von Anfang an",v4:"Zugriff nur mit Erlaubnis der Halter, jeder Zugriff wird protokolliert, und die Daten werden in der Europäischen Union gespeichert.",
+vPr:"Die Beta ist kostenlos.",vPr2:"Wir suchen mobile Tierärzte, Praxen und TFA, die sie testen und uns sagen, was fehlt.",vCta:"Jetzt bei Hausbesuchen testen",
+jH:"Machen Sie bei der Beta mit.",jP:"Wir starten 2027, mit begrenzten Plätzen. Wir schreiben Ihnen nur zur Beta.",jN:"Keine Werbung, und wir geben Ihre E-Mail-Adresse nicht weiter. Jede E-Mail enthält einen Abmeldelink.",
+lEm:"Ihre E-Mail-Adresse",lRole:"Ich bin…",rOwn:"Tierhalter/in",rMvet:"Mobile/r Tierärztin/-arzt",rCvet:"Tierärztin/-arzt in einer Praxis",rAtv:"TFA / Assistenz",rCli:"Praxisleitung",lTown:"Ort",opt:"(optional, damit wir Sie informieren können, wenn es in Ihrer Gegend einen Platz gibt)",
+c1:"Ich bin mindestens 14 Jahre alt, habe die Datenschutz-Basisinformationen gelesen und bin einverstanden, dass Zoocarta meine E-Mail-Adresse nutzt, um mich über die Beta zu informieren.",c2:"Zoocarta darf mich außerdem für ein kurzes Interview zur App kontaktieren (optional).",send:"Für die Beta anmelden",
+pS:"Datenschutz-Basisinformationen",pR:"Verantwortlicher",pF:"Zweck",pFv:"Sie informieren, wenn die Beta startet, und Sie – falls angekreuzt – zu einem Interview einladen.",pB:"Rechtsgrundlage",pBv:"Ihre Einwilligung, die Sie jederzeit widerrufen können, ohne dass dies die bisherige Verarbeitung berührt.",pD:"Empfänger",pDv:"Wir geben Ihre Daten nicht an Dritte weiter. Nur die Dienstleister, die dieses Formular hosten und die E-Mails versenden, verarbeiten sie in unserem Auftrag.",pT:"Übermittlungen",pC:"Speicherdauer",pCv:"Bis Sie sich abmelden, spätestens jedoch 12 Monate nach dem Start der Beta in Ihrer Gegend. Startet sie nicht bis zum 31.12.2027, löschen wir Ihre Daten an diesem Datum.",pDe:"Ihre Rechte",pDev:"Auskunft, Berichtigung, Löschung, Widerspruch, Einschränkung der Verarbeitung und Datenübertragbarkeit – per E-Mail an",pAepd:"Sie können außerdem Beschwerde bei der spanischen Datenschutzaufsichtsbehörde AEPD (aepd.es) einlegen.",
+okH:"Geschafft! Sie stehen auf der Liste.",okP:"Wir melden uns, wenn es in Ihrer Gegend einen Platz gibt. Keine Werbung.",
+qH:"Häufige Fragen",q1:"Was kostet es?",a1:"Für Tierhalter sind Gesundheitsakte und Notfallkarte kostenlos. Für einzelne Tierärzte und TFA ebenfalls. Für mobile Tierärzte und Praxen wird es einen kostenpflichtigen Tarif geben, dessen Preis wir mit den Beta-Teilnehmern festlegen. Die Beta ist kostenlos.",
+q6:"Und wenn meine Tierarztpraxis Zoocarta nicht nutzt?",a6:"Sie können die App trotzdem nutzen: Sie tragen Impfungen und Behandlungen selbst ein, sie werden als „Vom Halter notiert“ markiert. Sobald Ihre Praxis dabei ist, kann sie sie unterschreiben. Wenn Sie sie in der Beta haben möchten, schicken Sie ihr diese Seite.",
+q2:"Wann kann ich sie nutzen?",a2:"Wir planen eine geschlossene Beta 2027 in Spanien. Die Plätze sind begrenzt: Wir vergeben sie nach Reihenfolge der Anmeldung und nach Region und nennen Ihnen das genaue Datum.",
+q3:"Muss ich meine Praxissoftware wechseln?",a3:"Nein. Zoocarta läuft neben Ihrer bisherigen Praxissoftware, nicht an ihrer Stelle.",
+q4:"Ist das ein amtliches Dokument?",a4:"Nein. Unterschriebene Einträge tragen die nachvollziehbare Unterschrift der Tierärztin oder des Tierarztes, ersetzen aber weder den EU-Heimtierausweis noch amtliche Bescheinigungen.",
+q5:"Wo werden meine Daten liegen?",a5:"Auf Servern in der Europäischen Union. Sie entscheiden, wer das Profil Ihres Tieres sieht, der Zugang läuft von selbst ab, und Sie können Ihre Daten exportieren oder löschen. Was Ihre Praxis einträgt, bewahrt sie so lange auf, wie das Gesetz es verlangt.",
+ftC:"Kontakt:",eEm:"Bitte geben Sie eine gültige E-Mail-Adresse ein.",eC1:"Bitte kreuzen Sie das an, damit wir Ihnen schreiben dürfen.",eSend:"Das Senden hat nicht geklappt. Bitte versuchen Sie es gleich noch einmal.",pend:"wird noch ergänzt",xIn:"Wir übermitteln Ihre Daten nicht außerhalb der EU.",xOut:"Einige Dienstleister können Daten außerhalb der EU verarbeiten, auf Grundlage der Standardvertragsklauseln der EU-Kommission.",jN:"Sie melden sich an, indem Sie uns von Ihrer eigenen Adresse schreiben. Keine Werbung, keine Weitergabe Ihrer E-Mail; zum Abmelden genügt eine kurze Nachricht.",mOwn:"Anmelden: Ich habe ein Tier",mVet:"Anmelden: Ich bin Tierärztin/Tierarzt oder TFA",mAlt:"Ihr E-Mail-Programm öffnet sich nicht? Schreiben Sie an",pvL:"Verantwortlich: Miguel Llácer. Zweck: Sie über die Beta informieren. Rechtsgrundlage: Ihre Einwilligung, die Sie jederzeit widerrufen können. Erst ab 14 Jahren.",pvMore:"Mehr erfahren",lgl:"Impressum und Datenschutz",mSubO:"Zoocarta-Beta: Tierhalter/in",mSubV:"Zoocarta-Beta: tierärztliches Fachpersonal",mBody:"Hallo, ich möchte an der Zoocarta-Beta teilnehmen.\n\nOrt (optional): \n\nIch bin einverstanden, dass Sie diese E-Mail nur nutzen, um mich über die Beta zu informieren.",sH:"Helfen Sie uns, Zoocarta bekannt zu machen.",sP:"Wenn Sie jemanden mit Tieren kennen oder eine Tierärztin oder einen Tierarzt mit Hausbesuchen, schicken Sie ihnen diese Seite.",sBtn:"Seite teilen",sOk:"Link kopiert.",prev:"Vorschau: Diese Kopie der Seite speichert noch keine Anmeldungen."},
+ru:{o5h:"Сканируйте упаковку вакцины",o5:"Камерой считываются серия и срок годности с этикетки — прямо в телефоне, без интернета.",o6h:"Будильник на каждый приём",o6:"Укажите время каждого лекарства, и телефон будет напоминать каждый день.",o7h:"Клиники и неотложка рядом",o7:"Найдите на карте ветеринаров, круглосуточную помощь и места для прогулок с питомцем — с маршрутом.",o8h:"Страховка под рукой",o8:"Храните полис и телефон для страховых случаев и получайте напоминание до окончания срока.",vRh:"И для сельской ветеринарии",vRp:"Для тех, кто работает со скотом и лошадьми — на ферме и без связи.",r1h:"Хозяйства и выезды",r1:"Каждое хозяйство с регистрационным кодом, местоположением и маршрутом. Видно выезды на сегодня, их можно отмечать как выполненные.",r2h:"Группы и бирки",r2:"Обрабатывайте всю группу или отдельных животных по ушной бирке или микрочипу.",r3h:"Сроки ожидания",r3:"При записи лечения приложение показывает, до какого дня мясо и молоко нельзя использовать.",r4h:"Журнал обработок и рецепт",r4:"Выгрузите журнал в CSV для проверки и подготовьте рецепт. Это рабочие черновики: они не заменяют официальные документы.",ftBy:"Автор:",tryNow:"Хотите посмотреть сейчас? Попробуйте на Android, iPhone или компьютере",dH:"Попробуйте уже сейчас на телефоне или компьютере.",dP:"Это прототип, чтобы вы увидели, как всё работает. Данные хранятся только на вашем устройстве, без аккаунта и синхронизации, возможны ошибки.",dBtn:"Скачать для Android",dWeb:"Открыть веб-приложение",dPc:"Компьютер",dI1:"Откройте ссылку в Safari (не в Chrome).",dI2:"Нажмите «Поделиться» — квадрат со стрелкой вверх внизу экрана.",dI3:"Прокрутите вниз и выберите «На экран „Домой“». Нажмите «Добавить». Значок Zoocarta готов.",dC1:"Откройте ссылку в Chrome или Edge.",dC2:"Нажмите значок «Установить» справа в адресной строке и подтвердите «Установить».",dC3:"Приложение откроется в отдельном окне и останется на рабочем столе и в меню «Пуск».",navDl:"Попробовать",dBadge:"Тестовая версия",dVer:"Файл .apk · версия",dS1:"Нажмите кнопку и откройте скачанный файл.",dS2:"Если Android спросит, разрешите установку приложений из этого источника (Настройки › Установка неизвестных приложений).",dS3:"Если Google Play Защита сообщит, что не знает приложение, нажмите «Подробнее», а затем «Всё равно установить». Это потому, что приложения ещё нет в Google Play.",skip:"Перейти к содержанию",navLbl:"Разделы",navOwn:"Владельцам",navVet:"Ветеринарам",navFaq:"Вопросы",langLbl:"Язык",navCta:"Записаться",
+title:"Zoocarta · Вся его жизнь — с вами.",
+h1:"Вся его жизнь — с вами.",lead:"В вашем телефоне, на вашем языке и с подписью вашего ветеринара.",
+ctaOwn:"У меня есть питомец",ctaVet:"Я ветеринар или ассистент",f1:"Бесплатно для владельцев",f2:"Бета-версия запланирована на 2027 год",
+phoneAlt:"Пример карточки питомца в Zoocarta",mSub:"Собака · 4 года · 12,4 кг",mOff:"Без сети",mAl:"Аллергия: пенициллин",mR1:"Прививка от бешенства",mR1d:"15.03.2026 · следующая в марте 2027",mT1:"Подписано ветеринаром",mR2:"Дегельминтизация",mR2d:"02.11.2026",mT2:"Внесено ассистентом",mR3:"Вес: 12,4 кг",mR3d:"08.12.2026",mT3:"Записано владельцем · не проверено",smp:"Пример карточки на основе текущего прототипа приложения.",
+trH:"Вы знаете, кто сделал каждую запись.",trP:"У каждой записи есть отметка автора: вы, ассистент или ваш ветеринар.",
+tr1:"То, что записываете вы: вес, питание, симптомы, заметки. Полезно, но не проверено.",tr2:"Вносит ветеринарный ассистент со своим именем и названием клиники. Пока не подписано ветеринаром.",tr3:"Подписано ветеринаром с регистрационным номером и названием клиники.",
+trN:"Zoocarta не заменяет европейский паспорт животного и официальные сертификаты, а дополняет их и держит под рукой.",
+oEb:"Владельцам",oH:"Здоровье питомца под рукой, когда это нужно.",oP:"У ветеринара, в поездке или в экстренной ситуации посреди ночи. Без потерянных бумаг, даже без связи.",
+o1h:"Прививки и напоминания",o1:"Прививки, обработки от паразитов и лечение всех ваших питомцев, с напоминанием до срока.",
+o2h:"Экстренная карточка без сети",o2:"Аллергии, лекарства и контакт для экстренной связи видны даже без интернета.",
+o3h:"Вы решаете, кто её видит",o3:"Откройте доступ ветеринару по QR-коду или временному PIN-коду. Доступ закрывается автоматически.",
+o4h:"Ваш ветеринар в Испании — на вашем языке",o4:"Испанский, английский, французский, немецкий и русский. В том числе для тех, кто живёт в Испании и путешествует с питомцем.",
+oPr:"Бесплатно для владельцев.",oPr2:"Медкарта и экстренная карточка будут бесплатными. Выгрузить или удалить свои данные можно в любой момент.",oCta:"Записаться на бета-тест",
+vEb:"Zoocarta Pro · для выездных ветеринаров, клиник и ассистентов",vH:"Ваш кабинет — даже без связи.",vP:"Ваши пациенты и ваша подпись — с вами на каждом выезде, даже без связи. Подпишите прививку у клиента дома, и хозяин сразу получит всё в телефоне. В клинике Zoocarta Pro работает вместе с вашей программой учёта, а не вместо неё.",
+v1h:"По-настоящему без сети",v1:"Карточки на маршрут сохраняются в телефоне до выезда. Смотрите и вносите данные в гараже, в урбанизации или за городом — всё синхронизируется, когда появится связь.",
+v2h:"Больше никаких итогов в WhatsApp",v2:"После визита владелец получает на телефон прививки и назначения. Меньше звонков с одними и теми же вопросами.",
+v3h:"Ваша подпись с регистрационным номером",v3:"То, что вы подписываете, несёт ваше имя и номер. Записи ассистента помечены как его, пока вы их не подпишете.",
+v4h:"GDPR с самого начала",v4:"Доступ только с разрешения владельца, каждый доступ фиксируется, а данные будут храниться в Евросоюзе.",
+vPr:"Бета-версия бесплатна.",vPr2:"Ищем выездных ветеринаров, клиники и ассистентов, которые хотят попробовать и рассказать, чего не хватает.",vCta:"Хочу попробовать на выездах",
+jH:"Присоединяйтесь к бета-тесту.",jP:"Начинаем в 2027 году, мест немного. Писать будем только по поводу бета-версии.",jN:"Без рекламы, и мы никому не передаём ваш email. В каждом письме есть ссылка для отписки.",
+lEm:"Ваш email",lRole:"Я…",rOwn:"Владелец питомца",rMvet:"Выездной ветеринар",rCvet:"Ветеринар клиники",rAtv:"Ассистент ветеринара",rCli:"Руководитель клиники",lTown:"Населённый пункт",opt:"(необязательно, чтобы сообщить, когда в вашем районе появится место)",
+c1:"Мне 14 лет или больше, я ознакомлен(а) с основной информацией о конфиденциальности и даю согласие на использование моего email приложением Zoocarta для уведомления о бета-версии.",c2:"Можно связаться со мной для короткого интервью о приложении (необязательно).",send:"Записаться на бета-тест",
+pS:"Основная информация о конфиденциальности",pR:"Ответственный за обработку данных",pF:"Цель",pFv:"Сообщить вам о запуске бета-версии и, если вы отметили, пригласить на интервью.",pB:"Правовое основание",pBv:"Ваше согласие, которое можно отозвать в любой момент; это не влияет на уже выполненную обработку.",pD:"Получатели",pDv:"Мы не передаём ваши данные третьим лицам. Их обрабатывают по нашему поручению только сервисы, на которых размещена эта форма и через которые отправляются письма.",pT:"Передача за рубеж",pC:"Срок хранения",pCv:"Пока вы не отпишетесь, но не дольше 12 месяцев после запуска бета-версии в вашем районе. Если мы не запустим её до 31.12.2027, ваши данные будут удалены в эту дату.",pDe:"Ваши права",pDev:"Доступ, исправление, удаление, возражение, ограничение обработки и переносимость — напишите на",pAepd:"Также можно подать жалобу в Испанское агентство по защите данных (AEPD, aepd.es).",
+okH:"Готово! Вы в списке.",okP:"Мы сообщим, когда в вашем районе появится место. Без рекламы.",
+qH:"Частые вопросы",q1:"Сколько это стоит?",a1:"Для владельцев медкарта и экстренная карточка бесплатны. Для ветеринаров и ассистентов как частных лиц — тоже. Для выездных ветеринаров и клиник будет платный тариф, цену которого мы определим вместе с участниками бета-теста. Бета-версия бесплатна.",
+q6:"А если мой ветеринар не пользуется Zoocarta?",a6:"Пользоваться можно и так: вы сами вносите прививки и лечение, и они помечаются как «Записано владельцем». Когда ваш ветеринар подключится, он сможет их подписать. Если хотите, чтобы он участвовал в бета-тесте, отправьте ему эту страницу.",
+q2:"Когда я смогу пользоваться?",a2:"Мы планируем открыть закрытый бета-тест в Испании в 2027 году. Мест немного: будем давать их по очереди записи и по районам и сообщим точную дату.",
+q3:"Нужно ли менять программу клиники?",a3:"Нет. Zoocarta работает вместе с вашей нынешней программой учёта, а не вместо неё.",
+q4:"Это официальный документ?",a4:"Нет. Подписанные записи несут прослеживаемую подпись ветеринара, но не заменяют европейский паспорт животного и официальные сертификаты.",
+q5:"Где будут храниться мои данные?",a5:"На серверах в Евросоюзе. Вы решаете, кто видит карточку питомца, доступ закрывается автоматически, и вы можете выгрузить или удалить свои данные. То, что вносит ваша клиника, она хранит столько, сколько требует закон.",
+ftC:"Контакты:",eEm:"Введите корректный email.",eC1:"Отметьте это поле, чтобы мы могли вам написать.",eSend:"Не удалось отправить. Попробуйте ещё раз чуть позже.",pend:"будет указан",xIn:"Мы не передаём ваши данные за пределы ЕС.",xOut:"Некоторые сервисы могут обрабатывать данные за пределами ЕС на основе стандартных договорных условий Еврокомиссии.",jN:"Чтобы записаться, напишите нам со своей почты. Без рекламы, ваш email никому не передаётся; чтобы выйти из списка, просто напишите нам.",mOwn:"Записаться: у меня есть питомец",mVet:"Записаться: я ветеринар или ветфельдшер",mAlt:"Почта не открывается? Напишите на",pvL:"Ответственный: Мигель Льясер. Цель: сообщить вам о бета-тесте. Основание: ваше согласие, которое можно отозвать в любой момент. Только с 14 лет.",pvMore:"Подробнее",lgl:"Правовая информация и конфиденциальность",mSubO:"Бета Zoocarta: владелец питомца",mSubV:"Бета Zoocarta: ветеринарный специалист",mBody:"Здравствуйте, хочу записаться на бета-тест Zoocarta.\n\nГород (необязательно): \n\nСогласен(-на), чтобы вы использовали этот email только для сообщений о бета-тесте.",sH:"Помогите нам рассказать о Zoocarta.",sP:"Если вы знаете кого-то с животными или ветеринара, который работает на выезде, отправьте им эту страницу.",sBtn:"Поделиться страницей",sOk:"Ссылка скопирована.",prev:"Предпросмотр: эта копия страницы пока не сохраняет заявки."}
+};
+/* Spanish comes from the HTML itself */
+const nodes=[...document.querySelectorAll('[data-t]')];
+for(const n of nodes)T.es[n.dataset.t]=n.textContent;
+for(const n of document.querySelectorAll('[data-ta]'))T.es[n.dataset.ta]=n.getAttribute('aria-label');
+Object.assign(T.es,{title:document.title,eEm:"Escribe un email válido.",eC1:"Marca esta casilla para que podamos escribirte.",eSend:"No se ha podido enviar. Prueba de nuevo en un momento.",pend:"pendiente de indicar",xIn:"No transferimos tus datos fuera de la UE.",xOut:"Algunos proveedores pueden tratar datos fuera de la UE, con cláusulas contractuales tipo de la Comisión Europea.",sOk:"Enlace copiado.",mSubO:"Zoocarta beta: dueño/a",mSubV:"Zoocarta beta: profesional veterinario",mBody:"Hola, quiero apuntarme a la beta de Zoocarta.\n\nMunicipio (opcional): \n\nAcepto que uséis este email solo para avisarme de la beta."});
+const META={es:document.querySelector('meta[name=description]').content,en:"Their whole life, with you. Your animal's health record on your phone, signed by your vet. Works with no signal. Try it free on Android, iPhone or a computer.",fr:"Toute sa vie, avec vous. Le carnet de santé de votre animal sur votre téléphone, signé par votre vétérinaire. Fonctionne sans réseau. Essayez-la gratuitement sur Android, iPhone ou ordinateur.",de:"Sein ganzes Leben, bei Ihnen. Die Gesundheitsakte Ihres Tieres auf dem Handy, tierärztlich unterschrieben. Funktioniert ohne Netz. Kostenlos testen auf Android, iPhone oder Computer.",ru:"Вся его жизнь — с вами. Медкарта питомца в телефоне, с подписью ветеринара. Работает без интернета. Попробуйте бесплатно на Android, iPhone или компьютере."};
+const OGL={es:'es_ES',en:'en_GB',fr:'fr_FR',de:'de_DE',ru:'ru_RU'};
+/* French typography: narrow no-break space before ? ! ; no-break space before :, curly apostrophes */
+for(const k in T.fr)T.fr[k]=T.fr[k].replace(/ ([?!;])/g,' $1').replace(/ :/g,' :').replace(/'/g,'’');
+let L='es';
+const sel=document.getElementById('lang');
+const q=s=>document.querySelector(s);
+function setLang(l){
+ if(!T[l])l='es';L=l;const D=T[l];
+ document.documentElement.lang=l==='en'?'en-GB':l;
+ for(const n of nodes){const v=D[n.dataset.t];if(v)n.textContent=v}
+ for(const n of document.querySelectorAll('[data-ta]')){const v=D[n.dataset.ta];if(v)n.setAttribute('aria-label',v)}
+ document.title=D.title;
+ q('meta[name=description]').content=META[l];
+ q('meta[property="og:title"]').content=D.title;
+ q('meta[property="og:description"]').content=META[l];
+ q('meta[property="og:locale"]').content=OGL[l];
+ q('link[rel=canonical]').href=BASE+(l==='es'?'':'?lang='+l);
+ sel.value=l;
+ q('#apk').href=APK_URL;q('#apkv').textContent=APK_VER;for(const a of document.querySelectorAll('.pwa')){a.href=PWA_URL;a.closest('li').hidden=!PWA_URL}
+}
+const BASE='https://mllacer27-prog.github.io/zoocarta/info/';
+function pick(){
+ try{const u=new URLSearchParams(location.search).get('lang');if(u&&T[u])return u}catch(e){}
+ try{const s=localStorage.getItem('vp-lang');if(T[s])return s}catch(e){}
+ for(const x of navigator.languages||[navigator.language||'es']){const k=String(x).slice(0,2).toLowerCase();if(T[k])return k;if(['ca','gl','eu'].includes(k))return 'es'}
+ return 'en';
+}
+sel.addEventListener('change',()=>{setLang(sel.value);try{localStorage.setItem('vp-lang',L)}catch(e){}});
+setLang(pick());
+
+/* waitlist by email (no data stored on this site) */
+const EMAIL='migullacam@gmail.com';
+function ml(){const D=T[L];for(const [id,k] of [['mO','mSubO'],['mV','mSubV']])document.getElementById(id).href='mailto:'+EMAIL+'?subject='+encodeURIComponent(D[k])+'&body='+encodeURIComponent(D.mBody)}
+ml();sel.addEventListener('change',ml);
+/* share */
+const shb=document.getElementById('shb'),sho=document.getElementById('sho');
+shb.addEventListener('click',async()=>{
+ const url=BASE+(L==='es'?'':'?lang='+L);
+ if(navigator.share){try{await navigator.share({title:T[L].title,text:T[L].h1+' '+T[L].lead,url});return}catch(e){if(e&&e.name==='AbortError')return}}
+ try{await navigator.clipboard.writeText(url);sho.textContent=T[L].sOk}catch(e){sho.textContent=url}
+});
+}
+</script>
+</body>
+</html>
